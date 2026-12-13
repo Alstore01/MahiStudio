@@ -1,0 +1,65 @@
+galleryHelp|Pilih ikon untuk mengunduh SVG.|Select an icon to download its SVG.|Pilih ikon untuk memuat turun SVG.|Elige un icono para descargar su SVG.|Escolha um ícone para baixar o SVG.|Sélectionnez une icône pour télécharger son SVG.|Wähle ein Icon für den SVG-Download.|Нажмите на значок, чтобы скачать SVG.|SVG indirmek için simge seçin.|选择图标即可下载 SVG。|アイコンを選ぶと SVG を保存できます。|아이콘을 선택해 SVG를 다운로드하세요.
+findIcon|Cari ikon atau fungsi|Search icons or actions|Cari ikon atau fungsi|Buscar icono o función|Buscar ícone ou função|Icône ou fonction|Icon oder Funktion suchen|Найти значок или действие|Simge veya işlev ara|搜索图标或功能|アイコンや機能を検索|아이콘 또는 기능 검색
+flow|Cara kerja|Workflow|Aliran kerja|Flujo de trabajo|Fluxo de trabalho|Processus|Ablauf|Процесс|İş akışı|工作流程|ワークフロー|작업 흐름
+space|Ruang kerja|Workspace|Ruang kerja|Espacio de trabajo|Espaço de trabalho|Espace de travail|Arbeitsbereich|Рабочая область|Çalışma alanı|工作区|作業場所|작업 공간
+controls|Kontrol|Controls|Kawalan|Controles|Controles|Commandes|Steuerung|Управление|Denetimler|控件|操作|컨트롤
+writer|Penulis|Writer|Penulis|Autor|Autor|Auteur|Autor|Автор|Yazar|作者|執筆者|작성자
+arbiter|Arbiter|Arbiter|Penimbang tara|Árbitro|Árbitro|Arbitre|Schiedsrichter|Арбитр|Hakem|仲裁者|判定役|조정자
+path|Alur|Flow|Aliran|Flujo|Fluxo|Flux|Ablauf|Поток|Akış|流程|フロー|흐름
+allow|Izin|Permissions|Kebenaran|Permisos|Permissões|Autorisations|Rechte|Разрешения|İzinler|权限|権限|권한
+draft|Draf|Draft|Draf|Borrador|Rascunho|Brouillon|Entwurf|Черновик|Taslak|草稿|下書き|초안
+autoSelect|Pilih otomatis|Auto-select|Pilih automatik|Autoselección|Seleção automática|Sélection auto|Autom. Auswahl|Автовыбор|Otomatik seç|自动选择|自動選択|자동 선택
+codeReview|Review kode|Code review|Semakan kod|Revisión de código|Revisão de código|Revue de code|Code-Review|Проверка кода|Kod inceleme|代码审查|コードレビュー|코드 검토
+diagnostics|Diagnosis bug|Debugging|Nyahpepijat|Diagnóstico|Diagnóstico|Débogage|Fehlersuche|Отладка|Hata ayıklama|调试|デバッグ|디버깅
+privacy|Privasi|Privacy|Privasi|Privacidad|Privacidade|Confidentialité|Datenschutz|Приватность|Gizlilik|隐私|プライバシー|개인정보
+clean|Rapikan kode|Clean up code|Kemas kod|Limpiar código|Limpar código|Nettoyage du code|Code bereinigen|Очистка кода|Kod temizleme|整理代码|コード整理|코드 정리
+tests|Pengujian|Testing|Ujian|Pruebas|Testes|Tests|Tests|Тесты|Test|测试|テスト|테스트
+arch|Arsitektur|Architecture|Seni bina|Arquitectura|Arquitetura|Architecture|Architektur|Архитектура|Mimari|架构|アーキテクチャ|아키텍처
+ram|Hemat RAM|Save RAM|Jimat RAM|Ahorrar RAM|Poupar RAM|Économie de RAM|RAM sparen|Экономия ОЗУ|RAM tasarrufu|节省内存|メモリ節約|메모리 절약
+refactor|Refaktor|Refactor|Faktor semula|Refactorizar|Refatorar|Refactoriser|Refactoring|Рефакторинг|Yeniden düzenle|重构|リファクタリング|리팩터링
+access|Aksesibilitas|Accessibility|Kebolehcapaian|Accesibilidad|Acessibilidade|Accessibilité|Barrierefreiheit|Доступность|Erişilebilirlik|无障碍|アクセシビリティ|접근성
+meeting|Catatan rapat|Meeting notes|Nota mesyuarat|Notas de reunión|Notas de reunião|Compte rendu|Besprechungsnotizen|Протокол|Toplantı notları|会议纪要|議事録|회의록
+release|Rilis|Release|Keluaran|Versión|Versão|Version|Release|Релиз|Sürüm|发布|リリース|릴리스
+data|Data & SQL|Data & SQL|Data & SQL|Datos y SQL|Dados e SQL|Données et SQL|Daten & SQL|Данные и SQL|Veri ve SQL|数据和 SQL|データと SQL|데이터 및 SQL
+summary|Ringkasan|Summary|Ringkasan|Resumen|Resumo|Résumé|Übersicht|Сводка|Özet|摘要|要約|요약
+prism|Prisma|Prism|Prisma|Prisma|Prisma|Prisme|Prisma|Призма|Prizma|棱镜|プリズム|프리즘
+orbit|Orbit|Orbit|Orbit|Órbita|Órbita|Orbite|Umlaufbahn|Орбита|Yörünge|轨道|軌道|궤도
+shell|Cangkang|Shell|Cangkerang|Concha|Concha|Coquille|Schale|Оболочка|Kabuk|外壳|シェル|셸
+node|Simpul|Node|Nod|Nodo|Nó|Nœud|Knoten|Узел|Düğüm|节点|ノード|노드
+lens|Lensa|Lens|Kanta|Lente|Lente|Lentille|Linse|Линза|Mercek|透镜|レンズ|렌즈
+flame|Api|Flame|Api|Llama|Chama|Flamme|Flamme|Пламя|Alev|火焰|炎|불꽃
+axis|Sumbu|Axis|Paksi|Eje|Eixo|Axe|Achse|Ось|Eksen|轴|軸|축
+feather|Bulu|Feather|Bulu|Pluma|Pena|Plume|Feder|Перо|Tüy|羽毛|羽根|깃털
+wave|Gelombang|Wave|Gelombang|Onda|Onda|Onde|Welle|Волна|Dalga|波浪|波|파도
+crown|Mahkota|Crown|Mahkota|Corona|Coroa|Couronne|Krone|Корона|Taç|皇冠|王冠|왕관
+helix|Heliks|Helix|Heliks|Hélice|Hélice|Hélice|Helix|Спираль|Sarmal|螺旋|らせん|나선
+comet|Komet|Comet|Komet|Cometa|Cometa|Comète|Komet|Комета|Kuyruklu yıldız|彗星|彗星|혜성
+external|Layanan eksternal|External services|Perkhidmatan luar|Servicios externos|Serviços externos|Services externes|Externe Dienste|Внешние сервисы|Harici hizmetler|外部服务|外部サービス|외부 서비스
+branch|Cabang chat|Chat branch|Cabang sembang|Rama de chat|Ramificação|Branche de chat|Chat-Zweig|Ветка чата|Sohbet dalı|对话分支|チャットの分岐|채팅 분기
+home|Beranda|Home|Utama|Inicio|Início|Accueil|Startseite|Главная|Ana sayfa|首页|ホーム|홈
+folder|Folder|Folder|Folder|Carpeta|Pasta|Dossier|Ordner|Папка|Klasör|文件夹|フォルダー|폴더
+project|Proyek|Project|Projek|Proyecto|Projeto|Projet|Projekt|Проект|Proje|项目|プロジェクト|프로젝트
+team|Tim|Team|Pasukan|Equipo|Equipe|Équipe|Team|Команда|Ekip|团队|チーム|팀
+power|Daya|Power|Kuasa|Energía|Energia|Énergie|Energie|Питание|Güç|电源|電源|전원
+files|Unduhan|Downloads|Muat turun|Descargas|Downloads|Téléchargements|Downloads|Загрузки|İndirilenler|下载|ダウンロード|다운로드
+book|Buku catatan|Notebook|Buku nota|Cuaderno|Caderno|Carnet|Notizbuch|Блокнот|Not defteri|笔记本|ノート|노트
+disconnect|Putuskan|Disconnect|Putuskan|Desconectar|Desconectar|Déconnecter|Trennen|Отключить|Bağlantıyı kes|断开|切断|연결 해제
+image|Gambar|Image|Imej|Imagen|Imagem|Image|Bild|Изображение|Resim|图片|画像|이미지
+video|Video|Video|Video|Vídeo|Vídeo|Vidéo|Video|Видео|Video|视频|動画|동영상
+extensions|Ekstensi|Extensions|Sambungan|Extensiones|Extensões|Extensions|Erweiterungen|Расширения|Uzantılar|扩展|拡張機能|확장
+server|Server lokal|Local server|Pelayan setempat|Servidor local|Servidor local|Serveur local|Lokaler Server|Локальный сервер|Yerel sunucu|本地服务器|ローカルサーバー|로컬 서버
+min|Kecilkan|Minimize|Minimumkan|Minimizar|Minimizar|Réduire|Minimieren|Свернуть|Küçült|最小化|最小化|최소화
+max|Maksimalkan|Maximize|Maksimumkan|Maximizar|Maximizar|Agrandir|Maximieren|Развернуть|Büyüt|最大化|最大化|최대화
+down|Bawah|Down|Bawah|Abajo|Abaixo|Bas|Unten|Вниз|Aşağı|向下|下|아래
+up|Atas|Up|Atas|Arriba|Acima|Haut|Oben|Вверх|Yukarı|向上|上|위
+open|Buka|Open|Buka|Abrir|Abrir|Ouvrir|Öffnen|Открыть|Aç|打开|開く|열기
+change|Ganti|Change|Tukar|Cambiar|Alterar|Changer|Ändern|Изменить|Değiştir|切换|変更|변경
+add|Tambah|Add|Tambah|Añadir|Adicionar|Ajouter|Hinzufügen|Добавить|Ekle|添加|追加|추가
+select|Pilih|Select|Pilih|Elegir|Selecionar|Choisir|Auswählen|Выбрать|Seç|选择|選択|선택
+panel|Panel|Panel|Panel|Panel|Painel|Panneau|Bereich|Панель|Panel|面板|パネル|패널
+rename|Ubah nama|Rename|Namakan semula|Renombrar|Renomear|Renommer|Umbenennen|Переименовать|Yeniden adlandır|重命名|名前を変更|이름 변경
+time|Waktu|Time|Masa|Hora|Hora|Heure|Zeit|Время|Zaman|时间|時間|시간
+warning|Peringatan|Warning|Amaran|Aviso|Aviso|Avertissement|Warnung|Предупреждение|Uyarı|警告|警告|경고
+refresh|Perbarui|Refresh|Muat semula|Actualizar|Atualizar|Actualiser|Aktualisieren|Обновить|Yenile|刷新|更新|새로고침
+send|Kirim|Send|Hantar|Enviar|Enviar|Envoyer|Senden|Отправить|Gönder|发送|送信|전송
+success|Berhasil|Success|Berjaya|Éxito|Sucesso|Réussite|Erfolg|Успешно|Başarılı|成功|成功|성공

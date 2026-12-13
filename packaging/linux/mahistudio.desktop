@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=MahiStudio
+GenericName=AI Collaboration Studio
+GenericName[id]=Studio Kolaborasi AI
+Comment=Review code and coordinate agents in a local Git project
+Comment[id]=Tinjau kode dan koordinasikan agen di proyek Git lokal
+Exec=mahistudio
+TryExec=mahistudio
+Icon=mahistudio
+Terminal=false
+Categories=Development;IDE;
+Keywords=AI;Git;Rust;Agents;Code Review;
+Keywords[id]=AI;Git;Rust;Agen;Tinjauan Kode;

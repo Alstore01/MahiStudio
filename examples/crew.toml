@@ -1,0 +1,27 @@
+# Server lokal yang menyediakan POST /v1/chat/completions.
+# Ganti model sesuai yang tersedia pada perangkatmu.
+[limits]
+review_workers = 1
+rounds = 3
+tokens = 32000
+output = 1536
+
+[providers.local]
+kind = "openai"
+endpoint = "http://127.0.0.1:11434/v1/chat/completions"
+model = "qwen2.5-coder:3b"
+
+[providers.review]
+kind = "openai"
+endpoint = "http://127.0.0.1:11434/v1/chat/completions"
+model = "llama3.2:3b"
+
+[agents.coder]
+role = "implementer"
+provider = "local"
+prompt = "Make the smallest correct Rust change. Preserve public interfaces."
+
+[agents.critic]
+role = "reviewer"
+provider = "review"
+prompt = "Check behavior at boundaries and regressions independently. Name concrete evidence."

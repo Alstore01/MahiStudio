@@ -1,0 +1,44 @@
+{
+  "codebuddy-code": {
+    "url": "https://registry.npmjs.org/@tencent-ai/codebuddy-code/-/codebuddy-code-2.191.0.tgz",
+    "sha256": "5f4d0b8dca7204874c841e08ebb8963acad9c9222d4f9a942851e4d2fa3a956c",
+    "entry": "bin/codebuddy",
+    "size": 85
+  },
+  "auggie": {
+    "url": "https://registry.npmjs.org/@augmentcode/auggie/-/auggie-0.37.0.tgz",
+    "sha256": "bae4f1f08934e3045db1fdc2f39704af53b18760510cb05daff9a531833aa6ee",
+    "entry": "augment.mjs",
+    "size": 5
+  },
+  "gemini": {
+    "url": "https://registry.npmjs.org/@google/gemini-cli/-/gemini-cli-0.73.0.tgz",
+    "sha256": "e0353318f007d18db3f66033f24d918e0b106ee1b19b904388117cfab06194d0",
+    "entry": "bundle/gemini.js",
+    "size": 21
+  },
+  "qoder": {
+    "url": "https://registry.npmjs.org/@qoder-ai/qodercli/-/qodercli-1.1.111.tgz",
+    "sha256": "18d461c1d6f8ce2d3fb3d62c06e15a16d237b54fd5473e38481aece840306ba8",
+    "entry": "bundle/qoder-npm-dispatcher.cjs",
+    "size": 39
+  },
+  "copilot": {
+    "url": "https://registry.npmjs.org/@github/copilot-linux-x64/-/copilot-linux-x64-1.0.125.tgz",
+    "sha256": "17bd169fa2eb2b49d64e792c687d8d09b28f3bf472e49cf2ace7e6451d1201fe",
+    "entry": "copilot",
+    "size": 181
+  },
+  "cursor": {
+    "url": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/linux/x64/agent-cli-package.tar.gz",
+    "sha256": "05cc4609d415b89d2ef087739d98c08c1cef8e01f96ffaf8ead766bab7794df5",
+    "entry": "cursor-agent",
+    "size": 171
+  },
+  "node": {
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz",
+    "sha256": "dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937",
+    "entry": "bin/node",
+    "size": 59
+  }
+}

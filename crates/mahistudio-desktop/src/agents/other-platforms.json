@@ -1,0 +1,87 @@
+{
+  "macos-aarch64": {
+    "node": {
+      "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz",
+      "sha256": "a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14",
+      "entry": "bin/node"
+    },
+    "copilot": {
+      "url": "https://registry.npmjs.org/@github/copilot-darwin-arm64/-/copilot-darwin-arm64-1.0.125.tgz",
+      "sha512": "6edb581c86647a0e734b35e318c638d0fe37bc4e1eb46e52825964c258ca00d4a6e53bdc82f2f101c5125a525408901fe43476a31228dc752087fa0a48e36479",
+      "entry": "copilot"
+    },
+    "cursor": {
+      "url": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/darwin/arm64/agent-cli-package.tar.gz",
+      "sha256": "cf50ffd75dd14682be97ccb03c7482c683afeab02b482fb9cee70cfb5602637f",
+      "entry": "cursor-agent"
+    }
+  },
+  "macos-x86_64": {
+    "node": {
+      "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz",
+      "sha256": "584e8ea7a28ae61bd74d550c23883026b6febf7c0def35588a0ff62128875272",
+      "entry": "bin/node"
+    },
+    "copilot": {
+      "url": "https://registry.npmjs.org/@github/copilot-darwin-x64/-/copilot-darwin-x64-1.0.125.tgz",
+      "sha512": "a1bc64f63bec9ee6c591cd6720f2110e504a9ec6186a348c29ee70539b5dcb5f80dab7e19c8af932669582ca565c4bbe1ebf6404f2a34fff2b4d7377d4860781",
+      "entry": "copilot"
+    },
+    "cursor": {
+      "url": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/darwin/x64/agent-cli-package.tar.gz",
+      "sha256": "3a872d61bac269dac38c68c37ab735d2a496ceced73423b6407f690b3a6af95d",
+      "entry": "cursor-agent"
+    }
+  },
+  "windows-aarch64": {
+    "node": {
+      "url": "https://nodejs.org/dist/v24.24.0/win-arm64/node.exe",
+      "sha256": "d195496fd982b3eb399836039a4e94a110c887aa500d33ac3e4c0a4f347de096",
+      "entry": "node.exe"
+    },
+    "copilot": {
+      "url": "https://registry.npmjs.org/@github/copilot-win32-arm64/-/copilot-win32-arm64-1.0.125.tgz",
+      "sha512": "170da0211579c355a08441b4964a48f6f32f17798e4274a577209542da2ec23868e859b23d939ba564891fea469d7d69ae8d9b26680783a7b6c8942dc1846db2",
+      "entry": "copilot.exe"
+    },
+    "cursor": {
+      "url": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/arm64/agent-cli-package.zip",
+      "sha256": "0e29c5030c7151e4835ab76a763731d46bdebf6f3589967f13db59fe119977b6",
+      "entry": "index.js"
+    }
+  },
+  "windows-x86_64": {
+    "node": {
+      "url": "https://nodejs.org/dist/v24.24.0/win-x64/node.exe",
+      "sha256": "48d1892809ac34d21aed7b21b3fbf6d6a4273b34a6637215e02f2d8fcefcb38e",
+      "entry": "node.exe"
+    },
+    "copilot": {
+      "url": "https://registry.npmjs.org/@github/copilot-win32-x64/-/copilot-win32-x64-1.0.125.tgz",
+      "sha512": "e43532ddb7da1ef50416946e44cc6ff1042d1732ea557c9b0e354857ad272ba4814e57f748c53d63b17b68cc23085e3b8748aac7ae468841e3c21930ed0f6896",
+      "entry": "copilot.exe"
+    },
+    "cursor": {
+      "url": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/x64/agent-cli-package.zip",
+      "sha256": "08e09455787ce33d6acde2095e7ebb6f815f0c46028cb99c97c5a9a59da1e39d",
+      "entry": "index.js"
+    }
+  },
+  "linux-aarch64": {
+    "node": {
+      "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz",
+      "sha256": "b6f6681e3560e4d61ffbcd6686e25640624276f4b6b28015647bbeee0fb9a5a8",
+      "entry": "bin/node"
+    },
+    "copilot": {
+      "url": "https://registry.npmjs.org/@github/copilot-linux-arm64/-/copilot-linux-arm64-1.0.125.tgz",
+      "sha512": "43d5f9b1073114c8185c558bab249d98fca5c8991dd78a2df63aad2beca2aadcae64787ec68e60d3802a14c9cb8cf893c4eafcd4480da9cb48c16a4fabe5db72",
+      "entry": "copilot"
+    },
+    "cursor": {
+      "url": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/linux/arm64/agent-cli-package.tar.gz",
+      "sha256": "867102a8c063f1dff9333c443eb7f04a4c3a446bae9a4f03227d63afa70395cc",
+      "entry": "cursor-agent"
+    }
+  }
+}

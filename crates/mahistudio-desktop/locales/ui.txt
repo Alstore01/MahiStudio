@@ -1,0 +1,369 @@
+Bahasa|Language|Bahasa|Idioma|Idioma|Langue|Sprache|Язык|Dil|语言|言語|언어
+RUANG KERJA|WORKSPACE|RUANG KERJA|ESPACIO|ESPAÇO|ESPACE|ARBEITSBEREICH|РАБОЧАЯ ОБЛАСТЬ|ÇALIŞMA ALANI|工作区|ワークスペース|작업 공간
+Pilih ruang|Choose a workspace|Pilih ruang kerja|Elige un espacio|Escolha um espaço|Choisir un espace|Bereich wählen|Выберите область|Çalışma alanı seç|选择工作区|作業場所を選択|작업 공간 선택
+Setiap folder menyimpan daftar chat dan konfigurasi sendiri.|Each folder has its own chats and settings.|Setiap folder mempunyai sembang dan tetapan sendiri.|Cada carpeta tiene sus propios chats y ajustes.|Cada pasta tem suas conversas e configurações.|Chaque dossier a ses discussions et ses réglages.|Jeder Ordner hat eigene Chats und Einstellungen.|У каждой папки свои чаты и настройки.|Her klasörün kendi sohbetleri ve ayarları vardır.|每个文件夹都有独立的对话和设置。|フォルダーごとにチャットと設定を保存します。|각 폴더마다 별도의 채팅과 설정이 저장됩니다.
+Chat umum · tanpa folder|General chat · no folder|Sembang umum · tanpa folder|Chat general · sin carpeta|Conversa geral · sem pasta|Discussion sans dossier|Chat ohne Ordner|Общий чат без папки|Klasörsüz sohbet|普通对话 · 无文件夹|フォルダーなしでチャット|폴더 없이 채팅
+Folder proyek|Project folder|Folder projek|Carpeta del proyecto|Pasta do projeto|Dossier du projet|Projektordner|Папка проекта|Proje klasörü|项目文件夹|プロジェクトフォルダー|프로젝트 폴더
+Lokasi folder|Folder path|Lokasi folder|Ruta de la carpeta|Caminho da pasta|Chemin du dossier|Ordnerpfad|Путь к папке|Klasör yolu|文件夹路径|フォルダーのパス|폴더 경로
+Pilih folder proyek|Choose project folder|Pilih folder projek|Elegir carpeta del proyecto|Escolher pasta do projeto|Choisir le dossier du projet|Projektordner auswählen|Выбрать папку проекта|Proje klasörü seç|选择项目文件夹|プロジェクトフォルダーを選択|프로젝트 폴더 선택
+Buka proyek|Open project|Buka projek|Abrir proyecto|Abrir projeto|Ouvrir le projet|Projekt öffnen|Открыть проект|Projeyi aç|打开项目|プロジェクトを開く|프로젝트 열기
+Buat proyek contoh|Create sample project|Cipta projek contoh|Crear proyecto de ejemplo|Criar projeto de exemplo|Créer un projet exemple|Beispielprojekt erstellen|Создать пример проекта|Örnek proje oluştur|创建示例项目|サンプルを作成|예제 프로젝트 만들기
+Folder Git dengan commit membuka War Room. Proyek contoh membuat MahiLab berisi kode Rust.|Git folders with commits open War Room. The sample creates MahiLab with Rust code.|Folder Git dengan komit membuka War Room. Contoh MahiLab mengandungi kod Rust.|Las carpetas Git con commits abren War Room. El ejemplo crea MahiLab con código Rust.|Pastas Git com commits abrem o War Room. O exemplo cria MahiLab com código Rust.|Un dépôt Git avec des commits ouvre War Room. L’exemple crée MahiLab avec du code Rust.|Git-Ordner mit Commits öffnen den War Room. Das Beispiel erstellt MahiLab mit Rust-Code.|Репозитории Git с коммитами открываются в War Room. Пример создаёт MahiLab с кодом Rust.|Commit içeren Git klasörleri War Room’u açar. Örnek proje Rust koduyla MahiLab oluşturur.|包含提交的 Git 文件夹会打开 War Room。示例项目会创建包含 Rust 代码的 MahiLab。|コミットのある Git フォルダーは War Room で開きます。サンプルは Rust のコードを含む MahiLab を作成します。|커밋이 있는 Git 폴더는 War Room에서 열립니다. 예제는 Rust 코드가 담긴 MahiLab을 만듭니다.
+Setelan|Settings|Tetapan|Ajustes|Configurações|Réglages|Einstellungen|Настройки|Ayarlar|设置|設定|설정
+Tampilan|Appearance|Paparan|Aspecto|Aparência|Apparence|Design|Вид|Görünüm|外观|外観|화면
+Chat umum|General chat|Sembang umum|Chat general|Conversa geral|Discussion|Allgemeiner Chat|Общий чат|Genel sohbet|普通对话|一般チャット|일반 채팅
+Chat baru|New chat|Sembang baharu|Nuevo chat|Nova conversa|Nouvelle discussion|Neuer Chat|Новый чат|Yeni sohbet|新对话|新規チャット|새 채팅
+Kembali ke chat|Back to chat|Kembali ke sembang|Volver al chat|Voltar à conversa|Retour au chat|Zurück zum Chat|Назад в чат|Sohbete dön|返回对话|チャットに戻る|채팅으로 돌아가기
+Cari chat|Search chats|Cari sembang|Buscar chats|Buscar conversas|Rechercher|Chats suchen|Поиск по чатам|Sohbet ara|搜索对话|チャットを検索|채팅 검색
+Arsip chat|Chat archive|Arkib sembang|Chats archivados|Conversas arquivadas|Archives|Chatarchiv|Архив чатов|Sohbet arşivi|已归档对话|アーカイブ|채팅 보관함
+Riwayat chat|Chat history|Sejarah sembang|Historial de chats|Histórico|Historique|Chatverlauf|История чатов|Sohbet geçmişi|对话历史|チャット履歴|채팅 기록
+Aktif|Active|Aktif|Activo|Ativo|Actif|Aktiv|Активные|Etkin|活跃|有効|활성
+Arsip|Archive|Arkib|Archivo|Arquivo|Archives|Archiv|Архив|Arşiv|归档|アーカイブ|보관함
+Belum ada percakapan|No chats yet|Belum ada sembang|Aún no hay chats|Sem conversas|Aucune discussion|Noch keine Chats|Чатов пока нет|Henüz sohbet yok|暂无对话|チャットはまだありません|아직 채팅이 없습니다
+Tidak ada hasil|No results|Tiada hasil|Sin resultados|Sem resultados|Aucun résultat|Keine Ergebnisse|Нет результатов|Sonuç yok|无结果|結果なし|결과 없음
+Lebih baru|Newer|Lebih baharu|Recientes|Recentes|Plus récents|Neuer|Новее|Daha yeni|较新|新しい順|최신
+Lebih lama|Older|Lebih lama|Anteriores|Anteriores|Plus anciens|Älter|Старее|Daha eski|较早|古い順|이전
+Akun AI|AI accounts|Akaun AI|Cuentas de IA|Contas de IA|Comptes IA|KI-Konten|Аккаунты ИИ|YZ hesapları|AI 账户|AI アカウント|AI 계정
+API Key|API keys|Kunci API|Claves API|Chaves de API|Clés API|API-Schlüssel|Ключи API|API anahtarları|API 密钥|API キー|API 키
+Kuota & pemakaian|Quota & usage|Kuota & penggunaan|Cuota y uso|Cota e uso|Quotas et usage|Kontingent & Nutzung|Квоты и расход|Kota ve kullanım|配额与用量|割り当てと使用量|할당량 및 사용량
+Riwayat lokal|Local history|Sejarah setempat|Historial local|Histórico local|Historique local|Lokaler Verlauf|Локальная история|Yerel geçmiş|本地历史|ローカル履歴|로컬 기록
+Vault terkunci|Vault locked|Peti dikunci|Bóveda bloqueada|Cofre bloqueado|Coffre verrouillé|Tresor gesperrt|Хранилище закрыто|Kasa kilitli|存储库已锁定|保管庫はロック中|보관소 잠김
+Hubungkan model|Connect model|Sambung model|Conectar modelo|Conectar modelo|Connecter un modèle|Modell verbinden|Подключить модель|Model bağla|连接模型|モデルを接続|모델 연결
+Catatan|Notes|Nota|Notas|Notas|Notes|Notizen|Заметки|Notlar|笔记|ノート|노트
+Simpan|Save|Simpan|Guardar|Salvar|Enregistrer|Speichern|Сохранить|Kaydet|保存|保存|저장
+Batal|Cancel|Batal|Cancelar|Cancelar|Annuler|Abbrechen|Отмена|İptal|取消|キャンセル|취소
+Tutup|Close|Tutup|Cerrar|Fechar|Fermer|Schließen|Закрыть|Kapat|关闭|閉じる|닫기
+Selesai|Done|Selesai|Listo|Concluir|Terminé|Fertig|Готово|Bitti|完成|完了|완료
+Salin|Copy|Salin|Copiar|Copiar|Copier|Kopieren|Копировать|Kopyala|复制|コピー|복사
+Sematkan|Pin|Sematkan|Fijar|Fixar|Épingler|Anheften|Закрепить|Sabitle|置顶|固定|고정
+Lepas|Unpin|Nyahsemat|Desfijar|Desafixar|Détacher|Lösen|Открепить|Sabitlemeyi kaldır|取消置顶|固定を解除|고정 해제
+Arsipkan|Archive|Arkibkan|Archivar|Arquivar|Archiver|Archivieren|В архив|Arşivle|归档|アーカイブする|보관
+Judul chat|Chat title|Tajuk sembang|Título del chat|Título da conversa|Titre du chat|Chattitel|Название чата|Sohbet başlığı|对话标题|チャット名|채팅 제목
+Tulis pesan atau tempel kode…|Write a message or paste code…|Tulis mesej atau tampal kod…|Escribe un mensaje o pega código…|Escreva uma mensagem ou cole código…|Écrivez un message ou collez du code…|Nachricht schreiben oder Code einfügen…|Введите сообщение или вставьте код…|Mesaj yazın veya kod yapıştırın…|输入消息或粘贴代码…|メッセージを入力するかコードを貼り付け…|메시지를 쓰거나 코드를 붙여 넣으세요…
+Draf otomatis|Auto-draft|Draf automatik|Autoguardado|Rascunho automático|Brouillon auto|Auto-Entwurf|Авточерновик|Otomatik taslak|自动草稿|自動下書き|자동 초안
+Draf belum tersimpan|Draft not saved|Draf belum disimpan|Borrador sin guardar|Rascunho não salvo|Brouillon non enregistré|Entwurf nicht gespeichert|Черновик не сохранён|Taslak kaydedilmedi|草稿未保存|下書き未保存|초안 저장 안 됨
+Menyimpan draf…|Saving draft…|Menyimpan draf…|Guardando…|Salvando…|Enregistrement…|Speichern…|Сохранение…|Kaydediliyor…|保存中…|保存中…|저장 중…
+Draf lokal tersimpan|Draft saved locally|Draf disimpan|Borrador local guardado|Rascunho salvo|Brouillon enregistré|Lokal gespeichert|Сохранено локально|Yerel kayıt yapıldı|草稿已保存到本地|下書きを保存済み|로컬에 저장됨
+Dengan riwayat|Use history|Guna sejarah|Con historial|Com histórico|Avec historique|Mit Verlauf|С историей|Geçmişle|包含历史|履歴を含める|기록 포함
+Hanya pesan ini|This message only|Mesej ini sahaja|Solo este mensaje|Só esta mensagem|Ce message seul|Nur diese Nachricht|Только сообщение|Yalnızca bu mesaj|仅此消息|このメッセージのみ|이 메시지만
+Model|Models|Model|Modelos|Modelos|Modèles|Modelle|Модели|Modeller|模型|モデル|모델
+Agen|Agents|Ejen|Agentes|Agentes|Agents|Agenten|Агенты|Ajanlar|智能体|エージェント|에이전트
+Skill|Skills|Kemahiran|Habilidades|Habilidades|Compétences|Skills|Навыки|Beceriler|技能|スキル|스킬
+Pembaruan|Updates|Kemas kini|Actualizaciones|Atualizações|Mises à jour|Updates|Обновления|Güncellemeler|更新|更新|업데이트
+Kuota|Quota|Kuota|Cuota|Cota|Quota|Kontingent|Квота|Kota|配额|利用枠|할당량
+Akun|Account|Akaun|Cuenta|Conta|Compte|Konto|Аккаунт|Hesap|账户|アカウント|계정
+Lokal|Local|Setempat|Local|Local|Local|Lokal|Локально|Yerel|本地|ローカル|로컬
+Pemakaian|Usage|Penggunaan|Uso|Uso|Utilisation|Nutzung|Расход|Kullanım|用量|使用量|사용량
+Model utama|Main model|Model utama|Modelo principal|Modelo principal|Modèle principal|Hauptmodell|Основная модель|Ana model|主模型|メインモデル|기본 모델
+Anggota tim|Team members|Ahli pasukan|Miembros|Membros|Membres|Teammitglieder|Участники|Ekip üyeleri|团队成员|チームメンバー|팀원
+Tambah anggota|Add member|Tambah ahli|Añadir miembro|Adicionar membro|Ajouter un membre|Mitglied hinzufügen|Добавить участника|Üye ekle|添加成员|メンバーを追加|팀원 추가
+Mode kerja|Work mode|Mod kerja|Modo de trabajo|Modo de trabalho|Mode de travail|Arbeitsmodus|Режим работы|Çalışma modu|工作模式|作業モード|작업 모드
+Izin agen|Agent permissions|Kebenaran ejen|Permisos del agente|Permissões do agente|Autorisations|Agentenrechte|Права агента|Ajan izinleri|智能体权限|エージェント権限|에이전트 권한
+Provider|Provider|Penyedia|Proveedor|Provedor|Fournisseur|Anbieter|Провайдер|Sağlayıcı|提供商|プロバイダー|제공업체
+Model terhubung|Connected models|Model disambung|Modelos conectados|Modelos conectados|Modèles connectés|Verbundene Modelle|Подключённые модели|Bağlı modeller|已连接模型|接続済みモデル|연결된 모델
+Model dari server|Server models|Model pelayan|Modelos del servidor|Modelos do servidor|Modèles du serveur|Servermodelle|Модели сервера|Sunucu modelleri|服务器模型|サーバーのモデル|서버 모델
+Otomatis|Automatic|Automatik|Automático|Automático|Automatique|Automatisch|Автоматически|Otomatik|自动|自動|자동
+Plan|Plan|Rancang|Planificar|Planejar|Planifier|Planen|План|Planla|规划|計画|계획
+Edit|Edit|Sunting|Editar|Editar|Modifier|Bearbeiten|Правка|Düzenle|编辑|編集|편집
+Request Review|Ask first|Tanya dahulu|Confirmar|Confirmar|Confirmer|Nachfragen|Спросить|Önce sor|先确认|事前確認|먼저 확인
+Susun rencana|Make a plan|Buat rancangan|Crear plan|Criar plano|Créer un plan|Plan erstellen|Создать план|Plan hazırla|制定计划|計画を作成|계획 수립
+Usulkan kode|Propose code|Cadang kod|Proponer código|Propor código|Proposer du code|Code vorschlagen|Предложить код|Kod öner|建议代码|コードを提案|코드 제안
+Sesuai tugas|By task|Ikut tugas|Según la tarea|Por tarefa|Selon la tâche|Je nach Aufgabe|По задаче|Göreve göre|根据任务|タスクに応じて|작업에 따라
+Konfirmasi|Confirm|Sahkan|Confirmar|Confirmar|Confirmer|Bestätigen|Подтвердить|Onayla|确认|確認|확인
+Bergiliran|In turn|Bergilir|Por turnos|Em sequência|À tour de rôle|Nacheinander|По очереди|Sırayla|依次|順番に|순차
+Paralel|Parallel|Selari|Paralelo|Paralelo|En parallèle|Parallel|Параллельно|Paralel|并行|並列|병렬
+Hanya model utama|Main model only|Model utama sahaja|Solo modelo principal|Só modelo principal|Modèle principal seul|Nur Hauptmodell|Только основная|Yalnızca ana model|仅主模型|メインモデルのみ|기본 모델만
+Lepas semua|Clear all|Kosongkan|Quitar todo|Limpar tudo|Tout retirer|Alle entfernen|Снять все|Tümünü kaldır|全部移除|すべて解除|모두 해제
+Kamu|You|Anda|Tú|Você|Vous|Du|Вы|Sen|你|あなた|나
+Pesan sistem|System message|Mesej sistem|Mensaje del sistema|Mensagem do sistema|Message système|Systemnachricht|Системное сообщение|Sistem mesajı|系统消息|システムメッセージ|시스템 메시지
+Sesi agen|Agent session|Sesi ejen|Sesión del agente|Sessão do agente|Session de l’agent|Agentensitzung|Сеанс агента|Ajan oturumu|智能体会话|エージェントセッション|에이전트 세션
+Cabang|Branch|Cabang|Ramificar|Ramificar|Créer une branche|Abzweigen|Ответвить|Dallandır|分支|分岐|분기
+Lanjut ke Edit|Continue to Edit|Teruskan suntingan|Pasar a editar|Continuar editando|Passer à l’édition|Weiter zur Bearbeitung|К правке|Düzenlemeye geç|继续编辑|編集に進む|편집으로 이동
+Semua pesan|All messages|Semua mesej|Todos los mensajes|Todas as mensagens|Tous les messages|Alle Nachrichten|Все сообщения|Tüm mesajlar|全部消息|すべてのメッセージ|모든 메시지
+Hasil saja|Results only|Hasil sahaja|Solo resultados|Só resultados|Résultats seuls|Nur Ergebnisse|Только результаты|Yalnızca sonuçlar|仅结果|結果のみ|결과만
+Cari di semua pesan chat ini|Search this conversation|Cari dalam sembang ini|Buscar en este chat|Buscar nesta conversa|Rechercher dans ce chat|In diesem Chat suchen|Искать в чате|Sohbette ara|搜索此对话|チャット内を検索|이 채팅에서 검색
+Mencari…|Searching…|Mencari…|Buscando…|Buscando…|Recherche…|Suche…|Поиск…|Aranıyor…|搜索中…|検索中…|검색 중…
+Konteks chat|Chat context|Konteks sembang|Contexto del chat|Contexto da conversa|Contexte du chat|Chatkontext|Контекст чата|Sohbet bağlamı|对话上下文|チャットの文脈|채팅 맥락
+Compact sekarang|Compact now|Ringkaskan sekarang|Resumir ahora|Resumir agora|Résumer|Jetzt kürzen|Сжать сейчас|Şimdi özetle|立即压缩|今すぐ要約|지금 요약
+Muat pesan sebelumnya|Load earlier messages|Muat mesej lama|Cargar anteriores|Carregar anteriores|Messages précédents|Ältere Nachrichten|Загрузить ранние|Öncekileri yükle|加载较早消息|以前のメッセージ|이전 메시지 불러오기
+Lepas lampiran|Remove attachment|Buang lampiran|Quitar adjunto|Remover anexo|Retirer la pièce jointe|Anhang entfernen|Убрать вложение|Eki kaldır|移除附件|添付を解除|첨부 삭제
+Cari|Search|Cari|Buscar|Buscar|Rechercher|Suchen|Поиск|Ara|搜索|検索|검색
+Hentikan|Stop|Hentikan|Detener|Parar|Arrêter|Stoppen|Остановить|Durdur|停止|停止|중지
+Perlu perhatian|Needs attention|Perlu perhatian|Atención|Atenção|Attention|Hinweis|Внимание|Dikkat|请注意|要確認|확인 필요
+Sedang berjalan|In progress|Sedang berjalan|En curso|Em andamento|En cours|In Arbeit|В процессе|Devam ediyor|进行中|実行中|진행 중
+Tidak ada pilihan yang cocok.|No matching options.|Tiada pilihan sepadan.|Sin coincidencias.|Sem opções.|Aucun choix.|Keine Treffer.|Нет вариантов.|Seçenek yok.|没有匹配项。|候補なし。|일치하는 항목이 없습니다.
+Buka folder proyek|Open project folder|Buka folder projek|Abrir carpeta del proyecto|Abrir pasta do projeto|Ouvrir le dossier du projet|Projektordner öffnen|Открыть папку проекта|Proje klasörünü aç|打开项目文件夹|プロジェクトフォルダーを開く|프로젝트 폴더 열기
+Pilih folder|Select folder|Pilih folder|Elegir carpeta|Escolher pasta|Choisir le dossier|Ordner wählen|Выбрать папку|Klasör seç|选择文件夹|フォルダーを選択|폴더 선택
+Buka berkas|Open file|Buka fail|Abrir archivo|Abrir arquivo|Ouvrir le fichier|Datei öffnen|Открыть файл|Dosyayı aç|打开文件|ファイルを開く|파일 열기
+Cari dalam folder|Search folder|Cari dalam folder|Buscar en carpeta|Buscar na pasta|Rechercher dans le dossier|Ordner durchsuchen|Поиск в папке|Klasörde ara|搜索文件夹|フォルダー内を検索|폴더 검색
+Tersembunyi|Hidden|Tersembunyi|Ocultos|Ocultos|Masqués|Versteckt|Скрытые|Gizli|隐藏|隠しファイル|숨김
+Lokasi|Location|Lokasi|Ubicación|Local|Emplacement|Ort|Путь|Konum|位置|場所|위치
+Warna studio|Studio colors|Warna studio|Colores del estudio|Cores do estúdio|Couleurs du studio|Studiofarben|Цвета студии|Stüdyo renkleri|工作室配色|スタジオの色|스튜디오 색상
+Palet mengubah warna ikon, tombol, dan maskot.|The palette recolors icons, buttons and the mascot.|Palet menukar warna ikon, butang dan maskot.|La paleta cambia iconos, botones y mascota.|A paleta muda as cores dos ícones, botões e mascote.|La palette colore les icônes, boutons et la mascotte.|Die Palette färbt Symbole, Schaltflächen und Maskottchen.|Палитра меняет цвета значков, кнопок и талисмана.|Palet simge, düğme ve maskot renklerini değiştirir.|配色会更改图标、按钮和吉祥物的颜色。|アイコン、ボタン、マスコットの色が変わります。|아이콘, 버튼, 마스코트 색상이 함께 바뀝니다.
+Latar ruang|Background|Latar belakang|Fondo|Fundo|Arrière-plan|Hintergrund|Фон|Arka plan|背景|背景|배경
+Pilih gambar atau video|Choose image or video|Pilih imej atau video|Elegir imagen o vídeo|Escolher imagem ou vídeo|Choisir une image ou vidéo|Bild oder Video wählen|Выбрать фото или видео|Resim veya video seç|选择图片或视频|画像または動画を選択|이미지 또는 동영상 선택
+Hapus latar|Remove background|Buang latar|Quitar fondo|Remover fundo|Retirer le fond|Entfernen|Убрать фон|Arka planı sil|移除背景|背景を削除|배경 삭제
+Hemat baterai · gunakan bingkai diam|Battery saver · use a still frame|Jimat bateri · guna imej pegun|Ahorrar batería · imagen fija|Economia de bateria · imagem fixa|Économie d’énergie · image fixe|Energie sparen · Standbild|Экономия заряда · стоп-кадр|Pil tasarrufu · sabit kare|省电 · 使用静态画面|省電力 · 静止画を使用|절전 · 정지 화면 사용
+Hemat RAM · render antarmuka di CPU|Save RAM · render the interface on CPU|Jimat RAM · paparkan dengan CPU|Ahorrar RAM · usar CPU|Poupar RAM · renderizar na CPU|Économiser la RAM · rendu CPU|RAM sparen · CPU-Rendering|Экономия памяти · рендер на ЦП|RAM tasarrufu · CPU ile çiz|节省内存 · 使用 CPU 渲染|メモリ節約 · CPU 描画|메모리 절약 · CPU 렌더링
+Hemat token chat|Save chat tokens|Jimat token sembang|Ahorrar tokens|Economizar tokens|Économiser les jetons|Token sparen|Экономить токены|Token tasarrufu|节省令牌|トークンを節約|토큰 절약
+Compact otomatis|Auto-compact|Ringkasan automatik|Resumen automático|Resumo automático|Résumé automatique|Automatisch kürzen|Автосжатие|Otomatik özet|自动压缩|自動要約|자동 요약
+Sertakan riwayat saat mengirim chat|Include chat history|Sertakan sejarah sembang|Incluir historial|Incluir histórico|Inclure l’historique|Verlauf mitsenden|Включать историю|Geçmişi ekle|附带对话历史|チャット履歴を含める|채팅 기록 포함
+Tim chat|Chat team|Pasukan sembang|Equipo de chat|Equipe do chat|Équipe du chat|Chat-Team|Команда чата|Sohbet ekibi|对话团队|チャットチーム|채팅 팀
+Pembaruan manual|Manual updates|Kemas kini manual|Actualización manual|Atualização manual|Mise à jour manuelle|Manuelle Updates|Ручное обновление|Elle güncelleme|手动更新|手動更新|수동 업데이트
+Periksa pembaruan|Check for updates|Semak kemas kini|Buscar actualizaciones|Ver atualizações|Rechercher les mises à jour|Updates suchen|Проверить обновления|Güncellemeleri denetle|检查更新|更新を確認|업데이트 확인
+Perbarui otomatis saat aplikasi dibuka|Update automatically on launch|Kemas kini automatik semasa mula|Actualizar al abrir la aplicación|Atualizar ao abrir o app|Mise à jour au démarrage|Beim Start aktualisieren|Обновлять при запуске|Başlangıçta güncelle|启动时自动更新|起動時に自動更新|시작 시 자동 업데이트
+Alamat rilis resmi|Official release URL|URL keluaran rasmi|URL de versiones|URL de versões|Adresse des versions|Offizielle Update-URL|Адрес обновлений|Resmî sürüm adresi|官方更新地址|公式更新 URL|공식 업데이트 주소
+Koneksi model|Model connection|Sambungan model|Conexión de modelo|Conexão do modelo|Connexion au modèle|Modellverbindung|Подключение модели|Model bağlantısı|模型连接|モデル接続|모델 연결
+Lokal / kustom|Local / custom|Setempat / tersuai|Local / propio|Local / pessoal|Local / personnalisé|Lokal / eigen|Локально / своё|Yerel / özel|本地 / 自定义|ローカル / カスタム|로컬 / 사용자 지정
+Hubungkan|Connect|Sambung|Conectar|Conectar|Connecter|Verbinden|Подключить|Bağlan|连接|接続|연결
+Terhubung|Connected|Disambung|Conectado|Conectado|Connecté|Verbunden|Подключено|Bağlı|已连接|接続済み|연결됨
+Belum terhubung|Not connected|Belum disambung|Sin conexión|Desconectado|Non connecté|Nicht verbunden|Нет подключения|Bağlı değil|未连接|未接続|연결 안 됨
+Hubungkan & impor model|Connect & import models|Sambung dan import model|Conectar e importar|Conectar e importar|Connecter et importer|Verbinden und laden|Подключить и загрузить|Bağlan ve içe aktar|连接并导入模型|接続してモデルを取得|연결 및 모델 가져오기
+Lupakan koneksi|Forget connection|Lupakan sambungan|Olvidar conexión|Esquecer conexão|Oublier la connexion|Verbindung löschen|Удалить подключение|Bağlantıyı unut|忘记连接|接続を削除|연결 삭제
+Tambah akun|Add account|Tambah akaun|Añadir cuenta|Adicionar conta|Ajouter un compte|Konto hinzufügen|Добавить аккаунт|Hesap ekle|添加账户|アカウントを追加|계정 추가
+Login|Sign in|Log masuk|Iniciar sesión|Entrar|Connexion|Anmelden|Войти|Giriş yap|登录|ログイン|로그인
+Keluar|Sign out|Log keluar|Salir|Sair|Déconnexion|Abmelden|Выйти|Çıkış yap|退出登录|ログアウト|로그아웃
+Sinkronkan|Sync|Segerakkan|Sincronizar|Sincronizar|Synchroniser|Abgleichen|Синхронизация|Eşitle|同步|同期|동기화
+Pakai|Use|Guna|Usar|Usar|Utiliser|Nutzen|Выбрать|Kullan|使用|使用|사용
+Utama|Primary|Utama|Principal|Principal|Principal|Primär|Основной|Ana|主要|メイン|기본
+Batalkan login|Cancel sign-in|Batal log masuk|Cancelar acceso|Cancelar login|Annuler la connexion|Anmeldung abbrechen|Отменить вход|Girişi iptal et|取消登录|ログインを中止|로그인 취소
+Dokumentasi|Documentation|Dokumentasi|Documentación|Documentação|Documentation|Dokumentation|Документация|Belgeler|文档|ドキュメント|문서
+Akun di ruang ini|Workspace accounts|Akaun ruang ini|Cuentas del espacio|Contas deste espaço|Comptes de l’espace|Konten im Bereich|Аккаунты области|Alan hesapları|工作区账户|この場所のアカウント|작업 공간 계정
+Tersimpan|Saved|Disimpan|Guardado|Salvo|Enregistré|Gespeichert|Сохранено|Kayıtlı|已保存|保存済み|저장됨
+URL kustom|Custom URL|URL tersuai|URL propia|URL personalizada|URL personnalisée|Eigene URL|Свой URL|Özel URL|自定义网址|カスタム URL|사용자 지정 URL
+Cari penyedia, model, atau domain|Search providers, models or domains|Cari penyedia, model atau domain|Buscar proveedor, modelo o dominio|Buscar provedor, modelo ou domínio|Chercher un fournisseur, modèle ou domaine|Anbieter, Modell oder Domain suchen|Найти провайдера, модель или домен|Sağlayıcı, model veya alan adı ara|搜索提供商、模型或域名|提供元、モデル、ドメインを検索|제공업체, 모델 또는 도메인 검색
+Mode lokal|Local mode|Mod setempat|Modo local|Modo local|Mode local|Lokal|Локальный режим|Yerel mod|本地模式|ローカルモード|로컬 모드
+API HTTPS aktif|HTTPS API on|API HTTPS aktif|API HTTPS activa|API HTTPS ativa|API HTTPS active|HTTPS-API aktiv|HTTPS API активен|HTTPS API açık|HTTPS API 已启用|HTTPS API 有効|HTTPS API 켜짐
+Berjalan|Running|Berjalan|En curso|Em execução|En cours|Läuft|Выполняется|Çalışıyor|运行中|実行中|실행 중
+Perubahan|Changes|Perubahan|Cambios|Alterações|Modifications|Änderungen|Изменения|Değişiklikler|更改|変更|변경 사항
+Tim & model|Team & models|Pasukan dan model|Equipo y modelos|Equipe e modelos|Équipe et modèles|Team und Modelle|Команда и модели|Ekip ve modeller|团队与模型|チームとモデル|팀 및 모델
+Riwayat tugas|Task history|Sejarah tugas|Historial de tareas|Histórico de tarefas|Historique des tâches|Aufgabenverlauf|История задач|Görev geçmişi|任务历史|タスク履歴|작업 기록
+Arsip tugas|Task archive|Arkib tugas|Archivo de tareas|Arquivo de tarefas|Archive des tâches|Aufgabenarchiv|Архив задач|Görev arşivi|任务归档|タスクアーカイブ|작업 보관함
+Antrean|Queue|Baris gilir|Cola|Fila|File d’attente|Warteschlange|Очередь|Kuyruk|队列|キュー|대기열
+Antrean lokal|Local queue|Baris gilir setempat|Cola local|Fila local|File locale|Lokale Warteschlange|Локальная очередь|Yerel kuyruk|本地队列|ローカルキュー|로컬 대기열
++ Tugas baru|+ New task|+ Tugas baharu|+ Nueva tarea|+ Nova tarefa|+ Nouvelle tâche|+ Neue Aufgabe|+ Новая задача|+ Yeni görev|+ 新任务|+ 新規タスク|+ 새 작업
+ID tugas|Task ID|ID tugas|ID de tarea|ID da tarefa|ID de tâche|Aufgaben-ID|ID задачи|Görev kimliği|任务 ID|タスク ID|작업 ID
+Tujuan|Goal|Matlamat|Objetivo|Objetivo|Objectif|Ziel|Цель|Hedef|目标|目標|목표
+Berkas sumber|Source file|Fail sumber|Archivo fuente|Arquivo fonte|Fichier source|Quelldatei|Исходный файл|Kaynak dosya|源文件|ソースファイル|소스 파일
+Baris|Line|Baris|Línea|Linha|Ligne|Zeile|Строка|Satır|行|行|줄
+Jalankan tim|Run team|Jalankan pasukan|Ejecutar equipo|Executar equipe|Lancer l’équipe|Team starten|Запустить команду|Ekibi başlat|运行团队|チームを実行|팀 실행
+Antrekan|Enqueue|Masuk baris gilir|Encolar|Enfileirar|Mettre en file|Einreihen|В очередь|Sıraya al|加入队列|キューに追加|대기열 추가
+Periksa kode|Check code|Semak kod|Validar código|Verificar código|Vérifier le code|Code prüfen|Проверить код|Kodu denetle|检查代码|コードを確認|코드 검사
+Aktivitas|Activity|Aktiviti|Actividad|Atividade|Activité|Aktivität|Активность|Etkinlik|活动|アクティビティ|활동
+Tinjau perubahan|Review changes|Semak perubahan|Revisar cambios|Revisar alterações|Examiner les changements|Änderungen prüfen|Проверить изменения|Değişiklikleri incele|审查更改|変更を確認|변경 사항 검토
+Muat ulang|Reload|Muat semula|Recargar|Recarregar|Recharger|Neu laden|Обновить|Yenile|重新加载|再読み込み|새로고침
+Pulihkan|Restore|Pulihkan|Restaurar|Restaurar|Restaurer|Wiederherstellen|Восстановить|Geri yükle|还原|復元|복원
+Sebelum|Before|Sebelum|Antes|Antes|Avant|Vorher|До|Önce|之前|変更前|이전
+Sesudah|After|Selepas|Después|Depois|Après|Nachher|После|Sonra|之后|変更後|이후
+Sebelumnya|Previous|Sebelumnya|Anterior|Anterior|Précédent|Zurück|Назад|Önceki|上一页|前へ|이전
+Berikutnya|Next|Seterusnya|Siguiente|Próximo|Suivant|Weiter|Далее|Sonraki|下一页|次へ|다음
+Semua|All|Semua|Todo|Tudo|Tout|Alle|Все|Tümü|全部|すべて|전체
+Kobalt|Cobalt|Kobalt|Cobalto|Cobalto|Cobalt|Kobalt|Кобальт|Kobalt|钴蓝|コバルト|코발트
+Anggrek|Orchid|Orkid|Orquídea|Orquídea|Orchidée|Orchidee|Орхидея|Orkide|兰紫|ラン|난초
+Mawar|Rose|Mawar|Rosa|Rosa|Rose|Rose|Роза|Gül|玫红|ローズ|장미
+Bara|Ember|Bara|Brasa|Brasa|Braise|Glut|Уголь|Köz|余烬|残り火|불씨
+Giok|Jade|Jed|Jade|Jade|Jade|Jade|Нефрит|Yeşim|翡翠|ヒスイ|비취
+Laut|Ocean|Laut|Océano|Oceano|Océan|Ozean|Океан|Okyanus|海蓝|海|바다
+Hubungkan folder catatan|Connect notes folder|Sambung folder nota|Conectar carpeta de notas|Conectar pasta de notas|Relier le dossier de notes|Notizordner verbinden|Подключить папку заметок|Not klasörünü bağla|连接笔记文件夹|ノートフォルダーを接続|노트 폴더 연결
+Baca catatan|Read note|Baca nota|Leer nota|Ler nota|Lire la note|Notiz lesen|Читать заметку|Notu oku|读取笔记|ノートを読む|노트 읽기
+Ekspor chat ke Markdown|Export chat to Markdown|Eksport sembang ke Markdown|Exportar a Markdown|Exportar para Markdown|Exporter en Markdown|Als Markdown exportieren|Экспорт в Markdown|Markdown’a aktar|导出对话为 Markdown|Markdown に出力|Markdown으로 내보내기
+Pindai GitHub|Scan GitHub|Imbas GitHub|Analizar GitHub|Analisar GitHub|Analyser GitHub|GitHub prüfen|Проверить GitHub|GitHub tara|扫描 GitHub|GitHub をスキャン|GitHub 검사
+Pratinjau|Preview|Pratonton|Vista previa|Prévia|Aperçu|Vorschau|Просмотр|Önizleme|预览|プレビュー|미리 보기
+Lampirkan ke chat|Attach to chat|Lampir ke sembang|Adjuntar al chat|Anexar à conversa|Joindre au chat|An Chat anhängen|Прикрепить к чату|Sohbete ekle|添加到对话|チャットに添付|채팅에 첨부
+Kelola|Manage|Urus|Gestionar|Gerenciar|Gérer|Verwalten|Управление|Yönet|管理|管理|관리
+Hari ini|Today|Hari ini|Hoy|Hoje|Aujourd’hui|Heute|Сегодня|Bugün|今天|今日|오늘
+7 hari|7 days|7 hari|7 días|7 dias|7 jours|7 Tage|7 дней|7 gün|7 天|7 日|7일
+30 hari|30 days|30 hari|30 días|30 dias|30 jours|30 Tage|30 дней|30 gün|30 天|30 日|30일
+Panggilan|Calls|Panggilan|Llamadas|Chamadas|Appels|Aufrufe|Вызовы|Çağrılar|调用次数|呼び出し|호출
+Cari akun atau penyedia|Search accounts or providers|Cari akaun atau penyedia|Buscar cuenta o proveedor|Buscar conta ou provedor|Chercher un compte ou fournisseur|Konto oder Anbieter suchen|Поиск аккаунта или провайдера|Hesap veya sağlayıcı ara|搜索账户或提供商|アカウントまたは提供元を検索|계정 또는 제공업체 검색
+Percakapan agen, hasil tes, dan putusan akan tampil di sini.|Agent discussions, test results and decisions appear here.
+Ada edit yang belum disimpan. Tugas memakai tim aktif di bawah ini.|Unsaved edits exist. This task uses the active team shown below.
+Hanya pesan baru yang dikirim. Ringkasan tetap lokal.|Only new messages are sent. The summary stays on this device.
+Compact menyimpan kutipan penting dan pesan terbaru. Riwayat asli tetap lengkap.|Compaction keeps key excerpts and recent messages. Your full history stays intact.
+Diarsipkan · Mengirim pesan akan mengaktifkan chat ini lagi.|Archived · Sending a message reopens this chat.
+Aktifkan konteks riwayat untuk melanjutkan rencana.|Enable chat history to continue the plan.
+Atur provider CLI, argumen dan key_ref di sini. Simpan kunci hanya di keyring.|Set CLI providers, arguments and key_ref here. Store keys only in the system keyring.
+Gunakan + Provider untuk memberi agen ini model terpisah.|Use + Provider to assign a separate model to this agent.
+Belum ada pekerjaan. Isi tujuan di War Room lalu pilih Antrekan.|No jobs yet. Enter a goal in War Room and select Enqueue.
+Proses satu menjalankan pekerjaan terdepan di latar. Kamu bisa menutup jendela setelah status berubah menjadi Berjalan. Persetujuan commit tetap manual.|Process next runs the first queued job in the background. You can close the window once it starts. Commits still need approval.
+Izinkan koneksi eksternal sampai berganti ruang atau keluar|Allow external connections until you switch workspaces or exit
+Pilih penyedia, setujui peringatan, lalu login di browser. Model akan muncul di menu chat.|Choose a provider, review the warning and sign in using your browser. Models appear in the chat menu.
+Pakai solo memilih satu model. Pilih model lain atau tambah peninjau dari menu chat. Agen eksternal bekerja sendiri.|Use solo selects a single model. Choose another model or add reviewers from chat. External agents work independently.
+Hemat RAM · tidurkan agen setelah 5 menit tanpa aktivitas|Save memory · sleep after 5 minutes of inactivity
+Otomatis aktif saat dipakai. Agen dengan percakapan yang tidak bisa dilanjutkan tetap berjalan.|Agents wake on demand. Agents with sessions that cannot be resumed stay active.
+Izinkan API HTTPS sampai berganti ruang atau keluar|Allow HTTPS API access until you switch workspaces or exit|Benarkan API HTTPS sehingga bertukar ruang atau keluar|Permitir API HTTPS hasta cambiar de espacio o salir|Permitir API HTTPS até trocar de espaço ou sair|Autoriser les API HTTPS jusqu’au changement d’espace ou à la fermeture|HTTPS-API bis zum Wechsel oder Beenden zulassen|Разрешить HTTPS API до смены области или выхода|Alan değişene veya çıkana kadar HTTPS API izni ver|允许 HTTPS API 访问，直到切换工作区或退出|場所の切り替えまたは終了まで HTTPS API を許可|공간을 바꾸거나 종료할 때까지 HTTPS API 허용
+Model menerima konteks chat atau kode saat digunakan. Server lokal juga bisa meneruskan permintaan.|Models receive chat context or code when used. Local servers may also forward requests.|Model menerima konteks sembang atau kod. Pelayan tempatan juga boleh memajukan permintaan.|El modelo recibe contexto del chat o código. Los servidores locales pueden reenviar solicitudes.|O modelo recebe contexto ou código. Servidores locais podem encaminhar solicitações.|Le modèle reçoit du contexte ou du code. Les serveurs locaux peuvent transmettre les requêtes.|Modelle erhalten Chatkontext oder Code. Lokale Server können Anfragen weiterleiten.|Модель получает контекст чата или код. Локальный сервер может передавать запросы дальше.|Model sohbet bağlamı veya kod alır. Yerel sunucular istekleri iletebilir.|模型会接收对话上下文或代码。本地服务器也可能转发请求。|モデルに会話の文脈またはコードを送信します。ローカルサーバーが転送する場合もあります。|모델에 채팅 맥락이나 코드가 전송됩니다. 로컬 서버도 요청을 전달할 수 있습니다.
+ID model opsional · kosongkan untuk impor otomatis|Optional model ID · leave blank to import automatically|ID model pilihan · kosongkan untuk import automatik|ID de modelo opcional · vacío para importar|ID do modelo opcional · vazio para importar|ID de modèle facultatif · vide pour importer|Modell-ID optional · leer für Autoimport|ID модели · оставьте пустым для автоимпорта|Model kimliği · otomatik alma için boş bırakın|模型 ID 可选 · 留空自动导入|モデル ID · 空欄で自動取得|모델 ID · 비워 두면 자동 가져오기
+Aktif memakai konteks 8 KiB dan maks. 768 token per jawaban. Nonaktif memakai 64 KiB dan 2.048 token. Arsip tetap lengkap.|When on, use 8 KiB of context and up to 768 tokens per reply. When off, use 64 KiB and 2,048 tokens. Full history is preserved.|Aktif · 8 KiB dan 768 token setiap jawapan. Tidak aktif · 64 KiB dan 2,048 token. Arkib lengkap disimpan.|Activo · 8 KiB y hasta 768 tokens por respuesta. Inactivo · 64 KiB y 2048 tokens. Se conserva el historial.|Ativo · 8 KiB e até 768 tokens por resposta. Inativo · 64 KiB e 2048 tokens. O histórico é mantido.|Activé · 8 Kio et 768 jetons par réponse. Désactivé · 64 Kio et 2 048 jetons. Historique conservé.|Ein · 8 KiB und 768 Token pro Antwort. Aus · 64 KiB und 2048 Token. Der Verlauf bleibt erhalten.|Включено · 8 КиБ и до 768 токенов на ответ. Выключено · 64 КиБ и 2048 токенов. История сохраняется.|Açıkken 8 KiB ve yanıt başına 768 token. Kapalıyken 64 KiB ve 2048 token. Geçmiş korunur.|开启时使用 8 KiB 上下文，回复上限 768 个令牌。关闭时为 64 KiB 和 2048 个令牌。保留完整历史。|オンは 8 KiB・回答上限 768 トークン。オフは 64 KiB・2048 トークン。履歴は保持されます。|켜면 8 KiB, 응답당 최대 768토큰입니다. 끄면 64 KiB, 2048토큰입니다. 기록은 보존됩니다.
+Saat konteks mencapai 80% atau 96 pesan, ringkas lokal sebelum mengirim. Jika model utama menolak karena konteks penuh, coba sekali lagi dengan riwayat lebih pendek.|Summarize locally at 80% capacity or 96 messages. If the main model runs out of context, retry once with a shorter summary.
+Matikan agar model hanya menerima pesan dan lampiran saat ini, instruksi agen, serta diskusi tim pada giliran ini. Riwayat lokal tetap ada.|Turn off to send only the current message, attachments, agent instructions and this turn’s team discussion. Local history is preserved.
+Commit dan pemulihan checkpoint selalu perlu konfirmasi. Setelan berlaku di ruang ini.|Commits and checkpoint restores always require confirmation. These settings apply to this workspace.
+Hubungkan model lokal atau API untuk memilih anggota.|Connect a local or API model to choose members.
+Tutup MahiStudio, ekstrak paket terbaru untuk perangkat ini, lalu buka versi baru. Riwayat dan setelan tersimpan di luar folder aplikasi.|Quit MahiStudio, extract the new package for this device and open the new version. Your history and settings are stored separately.
+Berlaku untuk semua ruang. Pemasangan menunggu jika kamu sudah mulai bekerja. Riwayat dan pengaturan tetap di perangkat.|Applies to all workspaces. Installation waits if you have started working. History and settings stay on this device.
+Hanya rilis bertanda tangan MahiStudio yang bisa dipasang. Alamat ini terpisah dari server model dan tidak menerima kunci API.|Only releases signed by MahiStudio can be installed. This URL is separate from the model server and receives no API keys.
+Belum ada alamat rilis. Pemeriksaan otomatis nonaktif.|No release URL configured. Automatic checks are off.
+Untuk memasang pembaruan, jalankan bin/mahistudio dari paket Linux yang telah diekstrak.|To install updates, run bin/mahistudio from the extracted Linux package.
+Video memakai FFmpeg tanpa suara, hingga 12 fps. Pemutaran berhenti saat jendela kehilangan fokus.|Videos use FFmpeg without sound at up to 12 fps. Playback pauses when the window loses focus.|Video FFmpeg tanpa bunyi sehingga 12 fps. Dijeda apabila tetingkap hilang fokus.|Vídeo con FFmpeg sin sonido, hasta 12 fps. Se pausa al perder el foco.|Vídeo sem som via FFmpeg até 12 fps. Pausa quando a janela perde o foco.|FFmpeg affiche la vidéo sans son à 12 i/s maximum. Pause quand la fenêtre est inactive.|FFmpeg spielt Videos stumm mit bis zu 12 fps und pausiert bei inaktivem Fenster.|FFmpeg воспроизводит видео без звука до 12 кадр/с. В неактивном окне воспроизведение приостанавливается.|FFmpeg videoyu sessiz, en fazla 12 fps oynatır. Pencere odak dışındayken duraklar.|FFmpeg 静音播放，最高 12 帧/秒。窗口失去焦点时暂停。|FFmpeg で無音・最大 12 fps で再生します。非アクティブ時は一時停止します。|FFmpeg로 음소거 상태에서 최대 12fps로 재생합니다. 창이 비활성화되면 일시 중지합니다.
+Berlaku setelah aplikasi dibuka kembali. Matikan untuk memilih GPU otomatis. Inferensi model tetap mengikuti pengaturan server.|Applies after restart. Turn off for automatic GPU selection. Models still use the server’s inference settings.|Berkuat kuasa selepas mula semula. Matikan untuk GPU automatik. Model mengikut tetapan pelayan.|Se aplica al reiniciar. Desactiva para elegir GPU automáticamente. El servidor controla la inferencia.|Reinicie para aplicar. Desative para seleção automática da GPU. A inferência depende do servidor.|Prend effet au redémarrage. Désactivez pour la sélection automatique du GPU. Le serveur gère l’inférence.|Nach Neustart aktiv. Ausschalten für automatische GPU-Wahl. Inferenz bleibt beim Server.|После перезапуска. Отключите для автовыбора GPU. За вычисления модели отвечает сервер.|Yeniden başlatınca uygulanır. Otomatik GPU seçimi için kapatın. Model sunucu ayarlarını kullanır.|重启后生效。关闭后自动选择 GPU。模型推理由服务器设置决定。|再起動後に適用。オフで GPU を自動選択。推論はサーバー設定に従います。|다시 시작하면 적용됩니다. 끄면 GPU를 자동으로 선택합니다. 모델 추론은 서버 설정을 따릅니다.
+Pilih vault Obsidian atau folder pages Logseq. Ekspor membuat berkas Markdown baru tanpa menimpa catatan lama.|Choose an Obsidian vault or Logseq pages folder. Each export creates a new Markdown file and keeps existing notes.
+Ekspor menyimpan salinan chat tanpa enkripsi di folder pilihanmu. Aplikasi catatan dapat menyinkronkannya ke perangkat lain.|Export saves an unencrypted chat copy in the selected folder. Your notes app may sync it to other devices.
+Streamable HTTP · sambungkan server yang kamu percaya. Aplikasi meminta daftar resource dan tool.|Streamable HTTP · Connect a trusted server. MahiStudio requests the list of resources and tools.
+Saya sudah memeriksa tool dan argumen. Tool bisa mengubah data.|I checked the tool and its arguments. The tool may modify data.
+Pilih keahlian di kolom chat. Skill tambahan hanya berupa instruksi teks.|Select skills in the chat composer. Additional skills contain only text instructions.
+Pindai mengakses GitHub. Pemeriksaan nama, tipe berkas dan pola teks dapat melewatkan ancaman. Baca sebelum impor.|Scanning contacts GitHub. File names, file types and text checks may miss threats. Read each skill before import.
+Kunci tersimpan di keyring perangkat. Biaya dan akses model mengikuti penyedia.|Keys are stored in the device keyring. Prices and model access depend on the provider.
+Tindakan ini mengizinkan koneksi eksternal sampai berganti ruang atau keluar.|This allows external connections until you switch workspaces or quit.
+Lewati impor dan simpan kunci tanpa verifikasi. ID model berikut bisa berubah atau tidak tersedia di paketmu.|Save the key without checking it or importing models. The following model IDs may change or be unavailable on your plan.
+Impor otomatis membaca katalog penyedia. Beberapa katalog bisa diakses publik. Kunci baru teruji saat chat berhasil.|Auto-import reads the provider catalogue. Some catalogues are public. Only a successful chat confirms the key works.
+Pilih model di menu chat untuk dipakai sendiri atau bersama model lain.|Select a model in chat to use it alone or with others.
+Tidak ada hasil. Gunakan URL kustom untuk API yang kompatibel.|No matches. Use a custom URL for compatible APIs.
+Sinkronisasi gagal. Periksa koneksi atau izin akun. Data lama tetap ditampilkan.|Sync failed. Check your connection or account permissions. Showing previous data.
+Isi nama kelompok yang sama untuk memperbarui. Waktu reset opsional dalam menit.|Use the same group name to update. The reset time in minutes is optional.
+Periode berlaku untuk panggilan dan token lokal. Percobaan gagal tetap dihitung. Angka kuota mengikuti sumber dan waktu pengukuran masing-masing.|The period applies to local requests and tokens, including failed attempts. Quota readings depend on the source and measurement time.
+Perlu izin jaringan. Mendukung kunci OpenRouter, MahiRouter, dan DeepSeek. Batas API mengikuti respons model jika tersedia.|Requires network permission. Supports OpenRouter, MahiRouter and DeepSeek keys. API limits come from model responses when available.
+Susun rencana dan tanyakan hal yang belum jelas. Tunggu sebelum mengedit.|Plan the work and clarify open questions. Wait before editing.
+Langsung usulkan perubahan konkret dan cara mengujinya.|Suggest concrete edits and how to test them.
+Jawab langsung untuk tugas yang jelas. Susun rencana saat perlu klarifikasi.|Answer clear tasks directly. Plan when clarification is needed.
+Konfirmasi sebelum berbagi ke tim, mengirim ke API, atau memulai tugas Git.|Confirm before sharing with the team, sending to an API or starting a Git task.
+Mulai tanpa konfirmasi awal. Di chat, peninjau bekerja bergiliran.|Start without initial confirmation. Chat reviewers take turns.
+Jalankan beberapa peninjau sekaligus sesuai batas paralel.|Run several reviewers at once within the concurrency limit.
+Jelaskan perubahan yang kamu inginkan|Describe the changes you want|Terangkan perubahan yang diingini|Describe los cambios|Descreva as mudanças|Décrivez les modifications|Änderungen beschreiben|Опишите изменения|Değişiklikleri açıklayın|描述所需更改|変更内容を入力|원하는 변경 사항을 설명하세요
+Tim aktif|Active team|Pasukan aktif|Equipo activo|Equipe ativa|Équipe active|Aktives Team|Активная команда|Etkin ekip|当前团队|使用中のチーム|활성 팀
+Anggaran tugas|Task budget|Bajet tugas|Presupuesto|Orçamento|Budget|Aufgabenbudget|Бюджет задачи|Görev bütçesi|任务预算|タスク予算|작업 예산
+Atur tim|Configure team|Urus pasukan|Configurar equipo|Configurar equipe|Configurer l’équipe|Team einrichten|Настроить команду|Ekibi ayarla|配置团队|チーム設定|팀 설정
+Menunggu persetujuanmu|Waiting for your approval|Menunggu kelulusan|Esperando aprobación|Aguardando aprovação|En attente de votre accord|Wartet auf Freigabe|Нужно ваше одобрение|Onayınız bekleniyor|等待你的批准|承認待ち|승인 대기 중
+Perlu tinjauan manual|Manual review required|Perlu semakan manual|Revisión manual necesaria|Revisão manual necessária|Vérification manuelle requise|Manuell prüfen|Нужна ручная проверка|Elle inceleme gerekli|需人工审查|手動確認が必要|수동 검토 필요
+Belum ada perubahan di worktree agen ini.|No changes in this agent’s worktree yet.|Belum ada perubahan dalam worktree ini.|No hay cambios en este árbol.|Sem alterações nesta árvore.|Aucune modification dans cet arbre.|Keine Änderungen im Arbeitsbaum.|В рабочем дереве нет изменений.|Çalışma ağacında değişiklik yok.|该工作树暂无更改。|作業ツリーに変更はありません。|작업 트리에 변경 사항이 없습니다.
+Setujui commit di branch agen|Approve commit on agent branch|Luluskan komit di cabang ejen|Aprobar commit en la rama del agente|Aprovar commit na branch do agente|Valider le commit sur la branche de l’agent|Commit im Agenten-Branch erlauben|Одобрить коммит в ветке агента|Ajan dalındaki commit’i onayla|批准智能体分支上的提交|エージェントのブランチでコミットを承認|에이전트 브랜치 커밋 승인
+Pembaruan tersedia|Update available|Kemas kini tersedia|Actualización disponible|Atualização disponível|Mise à jour disponible|Update verfügbar|Есть обновление|Güncelleme var|有可用更新|更新あり|업데이트 있음
+Tidak ada pesan yang cocok.|No messages match.|Tiada mesej sepadan.|Sin mensajes.|Nenhuma mensagem.|Aucun message.|Keine Treffer.|Нет сообщений.|Mesaj bulunamadı.|无匹配消息。|該当メッセージなし。|일치하는 메시지가 없습니다.
+Tool MCP|MCP tool|Alat MCP|Herramienta MCP|Ferramenta MCP|Outil MCP|MCP-Werkzeug|Инструмент MCP|MCP aracı|MCP 工具|MCP ツール|MCP 도구
+Pratinjau SKILL.md|Preview SKILL.md|Pratonton SKILL.md|Ver SKILL.md|Prévia de SKILL.md|Aperçu de SKILL.md|SKILL.md ansehen|Просмотр SKILL.md|SKILL.md önizle|预览 SKILL.md|SKILL.md プレビュー|SKILL.md 미리 보기
+Instruksi untuk model|Model instructions|Arahan model|Instrucciones del modelo|Instruções do modelo|Consignes du modèle|Modellanweisungen|Инструкции модели|Model talimatları|模型指令|モデルへの指示|모델 지침
+Konteks yang dikirim ke model|Context shared with the model|Konteks dihantar|Contexto enviado|Contexto enviado|Contexte envoyé|Gesendeter Kontext|Переданный контекст|Gönderilen bağlam|已发送上下文|送信した文脈|전송된 맥락
+Jawaban asli model|Original model response|Jawapan asal|Respuesta original|Resposta original|Réponse originale|Originalantwort|Исходный ответ|Özgün yanıt|原始回复|元の回答|원본 답변
+Pemeriksaan kode manual|Manual code check|Semakan kod manual|Revisión manual|Revisão manual|Vérification manuelle|Manuelle Codeprüfung|Ручная проверка кода|Elle kod kontrolü|手动检查代码|手動コード確認|수동 코드 검사
+Cari pesan, agen, hasil tes, atau kode|Search messages, agents, tests or code|Cari mesej, ejen, ujian atau kod|Buscar mensajes, agentes, pruebas o código|Buscar mensagens, agentes, testes ou código|Chercher messages, agents, tests ou code|Nachrichten, Agenten, Tests oder Code suchen|Поиск сообщений, агентов, тестов и кода|Mesaj, ajan, test veya kod ara|搜索消息、智能体、测试或代码|メッセージ、エージェント、テスト、コードを検索|메시지, 에이전트, 테스트, 코드 검색
+Cari di seluruh riwayat proyek|Search project history|Cari sejarah projek|Buscar en el historial|Buscar no histórico|Chercher dans l’historique|Projektverlauf durchsuchen|Поиск по истории проекта|Proje geçmişini ara|搜索项目历史|プロジェクト履歴を検索|프로젝트 기록 검색
+Semua sesi|All sessions|Semua sesi|Todas las sesiones|Todas as sessões|Toutes les sessions|Alle Sitzungen|Все сеансы|Tüm oturumlar|全部会话|すべてのセッション|모든 세션
+Salin ke tugas baru|Copy to new task|Salin ke tugas baharu|Copiar a nueva tarea|Copiar para nova tarefa|Copier vers une tâche|In neue Aufgabe kopieren|В новую задачу|Yeni göreve kopyala|复制到新任务|新規タスクにコピー|새 작업에 복사
+Hasil tes|Test results|Hasil ujian|Resultados|Resultados|Tests|Testergebnisse|Тесты|Test sonuçları|测试结果|テスト結果|테스트 결과
+Pesan AI|AI messages|Mesej AI|Mensajes IA|Mensagens IA|Messages IA|KI-Nachrichten|Сообщения ИИ|YZ mesajları|AI 消息|AI メッセージ|AI 메시지
+Tutup  −|Close  −|Tutup −|Cerrar −|Fechar −|Fermer −|Schließen −|Закрыть −|Kapat −|关闭 −|閉じる −|닫기 −
+Detail  +|Details  +|Butiran +|Detalles +|Detalhes +|Détails +|Details +|Детали +|Ayrıntılar +|详情 +|詳細 +|상세 +
+Disetujui|Approved|Diluluskan|Aprobado|Aprovado|Approuvé|Freigegeben|Одобрено|Onaylandı|已批准|承認済み|승인됨
+Menunggu persetujuan|Awaiting approval|Menunggu kelulusan|Pendiente|Aguardando aprovação|En attente|Freigabe ausstehend|Ждёт одобрения|Onay bekliyor|待批准|承認待ち|승인 대기
+Perlu tinjauan|Needs review|Perlu semakan|Necesita revisión|Revisão necessária|À vérifier|Prüfung nötig|Нужна проверка|İnceleme gerekli|待审查|要確認|검토 필요
+Gagal|Failed|Gagal|Error|Falhou|Échec|Fehlgeschlagen|Ошибка|Başarısız|失败|失敗|실패
+Dipulihkan|Restored|Dipulihkan|Restaurado|Restaurado|Restauré|Wiederhergestellt|Восстановлено|Geri yüklendi|已还原|復元済み|복원됨
+Sesi tercatat|Recorded sessions|Sesi direkod|Sesiones guardadas|Sessões salvas|Sessions enregistrées|Gespeicherte Sitzungen|Записанные сеансы|Kayıtlı oturumlar|已记录会话|保存セッション|저장된 세션
+Aktivitas lokal|Local activity|Aktiviti setempat|Actividad local|Atividade local|Activité locale|Lokale Aktivität|Локальная активность|Yerel etkinlik|本地活动|ローカル活動|로컬 활동
+Lihat sesi|View session|Lihat sesi|Ver sesión|Ver sessão|Voir la session|Sitzung öffnen|Открыть сеанс|Oturumu gör|查看会话|セッションを表示|세션 보기
+Belum ada catatan yang cocok.|No matching entries.|Tiada rekod sepadan.|Sin registros.|Sem registros.|Aucune entrée.|Keine Einträge.|Нет записей.|Kayıt yok.|无匹配记录。|記録なし。|기록이 없습니다.
+Lokal terenkripsi|Encrypted locally|Disulitkan setempat|Cifrado local|Criptografia local|Chiffrement local|Lokal verschlüsselt|Локально зашифровано|Yerel şifreleme|本地加密|ローカル暗号化|로컬 암호화
+Pilih lokasi untuk MahiLab|Choose a location for MahiLab|Pilih lokasi MahiLab|Ubicación de MahiLab|Local do MahiLab|Emplacement de MahiLab|Ort für MahiLab|Путь к MahiLab|MahiLab konumu|选择 MahiLab 位置|MahiLab の保存先|MahiLab 위치
+Folder catatan|Notes folder|Folder nota|Carpeta de notas|Pasta de notas|Dossier de notes|Notizordner|Папка заметок|Not klasörü|笔记文件夹|ノートフォルダー|노트 폴더
+Buka catatan|Open note|Buka nota|Abrir nota|Abrir nota|Ouvrir la note|Notiz öffnen|Открыть заметку|Notu aç|打开笔记|ノートを開く|노트 열기
+Gambar atau video latar|Background image or video|Imej atau video latar|Imagen o vídeo de fondo|Imagem ou vídeo de fundo|Image ou vidéo de fond|Hintergrundbild oder Video|Фоновое фото или видео|Arka plan görseli veya videosu|背景图片或视频|背景画像または動画|배경 이미지 또는 동영상
+Folder tidak ditemukan|Folder not found|Folder tidak ditemui|Carpeta no encontrada|Pasta não encontrada|Dossier introuvable|Ordner nicht gefunden|Папка не найдена|Klasör bulunamadı|找不到文件夹|フォルダーなし|폴더를 찾을 수 없음
+Pilih folder.|Choose a folder.|Pilih folder.|Elige una carpeta.|Escolha uma pasta.|Choisissez un dossier.|Ordner wählen.|Выберите папку.|Klasör seçin.|请选择文件夹。|フォルダーを選択。|폴더를 선택하세요.
+Folder tidak bisa dibuka|Cannot open this folder|Gagal membuka folder|No se puede abrir|Não foi possível abrir|Ouverture impossible|Öffnen fehlgeschlagen|Не удалось открыть папку|Klasör açılamıyor|无法打开文件夹|開けません|폴더를 열 수 없음
+Lokasi atau format berkas tidak sesuai.|Invalid location or file format.|Lokasi atau format tidak sah.|Ruta o formato no válido.|Caminho ou formato inválido.|Chemin ou format incorrect.|Pfad oder Format ungültig.|Неверный путь или формат.|Konum veya biçim geçersiz.|路径或格式无效。|パスまたは形式が無効です。|경로 또는 형식이 잘못되었습니다.
+Tidak ada item yang sesuai.|No matching items.|Tiada item sepadan.|Sin resultados.|Sem resultados.|Aucun élément.|Keine Treffer.|Нет совпадений.|Öğe yok.|无匹配项。|一致する項目なし。|항목이 없습니다.
+Buat MahiLab|Create MahiLab|Cipta MahiLab|Crear MahiLab|Criar MahiLab|Créer MahiLab|MahiLab erstellen|Создать MahiLab|MahiLab oluştur|创建 MahiLab|MahiLab を作成|MahiLab 만들기
+Trio paralel|Parallel trio|Trio selari|Trío paralelo|Trio paralelo|Trio parallèle|Paralleles Trio|Трио параллельно|Paralel üçlü|并行三人组|並列トリオ|병렬 트리오
+Hemat token|Save tokens|Jimat token|Ahorrar tokens|Poupar tokens|Économiser|Token sparen|Экономия токенов|Token tasarrufu|节省令牌|トークン節約|토큰 절약
+Editor visual|Visual editor|Editor visual|Editor visual|Editor visual|Éditeur visuel|Visueller Editor|Визуальный редактор|Görsel düzenleyici|可视化编辑器|ビジュアル編集|시각 편집기
+Belum disimpan|Unsaved|Belum disimpan|Sin guardar|Não salvo|Non enregistré|Ungespeichert|Не сохранено|Kaydedilmedi|未保存|未保存|저장 안 됨
+Sesuai tim aktif|Matches active team|Sama dengan pasukan aktif|Igual al equipo activo|Igual à equipe ativa|Équipe active identique|Wie aktives Team|Как активная команда|Etkin ekiple aynı|与当前团队一致|現在のチームと同じ|활성 팀과 동일
+Batalkan edit|Discard edits|Batal suntingan|Descartar cambios|Descartar edições|Annuler les modifications|Verwerfen|Отменить правки|Düzenlemeleri sil|放弃编辑|変更を破棄|편집 취소
+Simpan tim|Save team|Simpan pasukan|Guardar equipo|Salvar equipe|Enregistrer l’équipe|Team speichern|Сохранить команду|Ekibi kaydet|保存团队|チームを保存|팀 저장
+Anggota|Members|Ahli|Miembros|Membros|Membres|Mitglieder|Участники|Üyeler|成员|メンバー|구성원
+Reviewer bersamaan|Concurrent reviewers|Penyemak serentak|Revisores simultáneos|Revisores simultâneos|Réviseurs simultanés|Parallele Prüfer|Параллельные проверки|Eşzamanlı inceleyenler|并行审查者|同時レビュアー|동시 검토자
+Berurutan · hemat RAM|Sequential · save memory|Berurutan · jimat RAM|En serie · ahorrar RAM|Em série · poupar RAM|En série · économiser la RAM|Nacheinander · RAM sparen|По очереди · меньше памяти|Sırayla · az RAM|串行 · 节省内存|順次 · 省メモリ|순차 · 메모리 절약
+Paralel · per kelompok|Parallel · in groups|Selari · berkumpulan|En paralelo · grupos|Paralelo · grupos|En parallèle · groupes|Parallel · Gruppen|Параллельно · группами|Paralel · gruplar|并行 · 分组|並列 · グループ|병렬 · 그룹별
+Hapus agen|Remove agent|Buang ejen|Quitar agente|Remover agente|Retirer l’agent|Agent entfernen|Удалить агента|Ajanı kaldır|移除智能体|エージェントを削除|에이전트 삭제
+Nama agen|Agent name|Nama ejen|Nombre del agente|Nome do agente|Nom de l’agent|Agentenname|Имя агента|Ajan adı|智能体名称|エージェント名|에이전트 이름
+Gunakan model yang sudah terhubung|Use a connected model|Guna model disambung|Usar modelo conectado|Usar modelo conectado|Utiliser un modèle connecté|Verbundenes Modell nutzen|Подключённая модель|Bağlı model kullan|使用已连接模型|接続済みモデルを使用|연결된 모델 사용
+Endpoint chat|Chat endpoint|URL sembang|URL de chat|URL do chat|URL du chat|Chat-Endpunkt|Адрес чата|Sohbet adresi|对话端点|チャット接続先|채팅 엔드포인트
+Cari model|Search models|Cari model|Buscar modelo|Buscar modelo|Chercher un modèle|Modell suchen|Поиск модели|Model ara|搜索模型|モデルを検索|모델 검색
+Edit satu baris · JSON Schema|Single line edit · JSON Schema|Sunting satu baris · JSON Schema|Editar una línea · JSON Schema|Editar uma linha · JSON Schema|Modifier une ligne · JSON Schema|Eine Zeile · JSON Schema|Одна строка · JSON Schema|Tek satır · JSON Schema|单行编辑 · JSON Schema|1 行編集 · JSON Schema|한 줄 편집 · JSON Schema
+Bridge CLI · ubah perintah lewat Edit TOML.|CLI bridge · change command in Edit TOML.|Ubah arahan CLI dalam Edit TOML.|Edita el comando CLI en Edit TOML.|Altere o comando CLI em Edit TOML.|Modifiez la commande CLI dans Edit TOML.|CLI-Befehl in Edit TOML ändern.|Измените команду CLI в Edit TOML.|CLI komutunu Edit TOML ile değiştirin.|在 Edit TOML 中修改 CLI 命令。|Edit TOML で CLI コマンドを変更。|Edit TOML에서 CLI 명령 변경.
+Instruksi agen|Agent instructions|Arahan ejen|Instrucciones del agente|Instruções do agente|Consignes de l’agent|Agentenanweisungen|Инструкции агента|Ajan talimatları|智能体指令|エージェントの指示|에이전트 지침
+Ronde|Rounds|Pusingan|Rondas|Rodadas|Tours|Runden|Раунды|Turlar|轮次|ラウンド|라운드
+Token tugas|Task tokens|Token tugas|Tokens de tarea|Tokens da tarefa|Jetons de tâche|Aufgabentoken|Токены задачи|Görev tokenları|任务令牌|タスクのトークン|작업 토큰
+Token balasan|Reply tokens|Token jawapan|Tokens de respuesta|Tokens da resposta|Jetons de réponse|Antworttoken|Токены ответа|Yanıt tokenları|回复令牌|応答トークン|응답 토큰
+Menunggu|Waiting|Menunggu|En espera|Aguardando|En attente|Wartend|Ожидание|Bekliyor|等待中|待機中|대기 중
+Buka tugas|Open task|Buka tugas|Abrir tarea|Abrir tarefa|Ouvrir la tâche|Aufgabe öffnen|Открыть задачу|Görevi aç|打开任务|タスクを開く|작업 열기
+Proses satu|Process next|Proses seterusnya|Procesar siguiente|Processar próxima|Traiter la suivante|Nächste starten|Следующая задача|Sıradakini işle|处理下一项|次を処理|다음 작업 처리
+Lanjutkan di browser jika diminta.|Continue in your browser if prompted.|Teruskan dalam pelayar jika diminta.|Continúa en el navegador si se solicita.|Continue no navegador se solicitado.|Continuez dans le navigateur si demandé.|Bei Aufforderung im Browser fortfahren.|При запросе продолжите в браузере.|İstenirse tarayıcıda devam edin.|按提示在浏览器中继续。|指示があればブラウザーで続行。|메시지가 뜨면 브라우저에서 계속하세요.
+Tidur · aktif saat dipakai|Sleeping · wakes on demand|Tidur · aktif bila digunakan|En reposo · bajo demanda|Em repouso · sob demanda|En veille · à la demande|Ruht · bei Bedarf aktiv|Спит · запуск по запросу|Uyuyor · gerektiğinde açılır|休眠 · 按需唤醒|待機 · 使用時に再開|절전 · 사용 시 재개
+Sesi belum aktif di ruang ini|Session inactive in this workspace|Sesi belum aktif di sini|Sesión inactiva aquí|Sessão inativa aqui|Session inactive ici|Sitzung hier inaktiv|Сеанс здесь неактивен|Oturum burada etkin değil|当前工作区会话未激活|この場所では未接続|이 공간에서 비활성
+Pakai solo|Use solo|Guna solo|Usar solo|Usar só|En solo|Einzeln|Отдельно|Tek kullan|单独使用|単独使用|단독 사용
+Masuk lagi|Sign in again|Log masuk semula|Volver a entrar|Entrar de novo|Se reconnecter|Neu anmelden|Войти снова|Tekrar giriş|重新登录|再ログイン|다시 로그인
+ChatGPT · Sesuai paket|ChatGPT · Based on your plan|ChatGPT · Ikut pelan|ChatGPT · Según el plan|ChatGPT · Conforme o plano|ChatGPT · Selon le forfait|ChatGPT · Nach Tarif|ChatGPT · По тарифу|ChatGPT · Plana göre|ChatGPT · 根据套餐|ChatGPT · プランによる|ChatGPT · 요금제 기준
+Batas kredit di browser|Credit limit in browser|Had kredit di pelayar|Límite en navegador|Limite no navegador|Limite dans le navigateur|Limit im Browser|Лимит в браузере|Tarayıcıda limit|在浏览器查看额度|ブラウザーで上限を確認|브라우저에서 한도 확인
+MahiRouter lokal|Local MahiRouter|MahiRouter setempat|MahiRouter local|MahiRouter local|MahiRouter local|MahiRouter lokal|Локальный MahiRouter|Yerel MahiRouter|本地 MahiRouter|ローカル MahiRouter|로컬 MahiRouter
+Langganan MahiRouter|MahiRouter subscription|Langganan MahiRouter|Suscripción MahiRouter|Assinatura MahiRouter|Abonnement MahiRouter|MahiRouter-Abo|Подписка MahiRouter|MahiRouter aboneliği|MahiRouter 订阅|MahiRouter 契約|MahiRouter 구독
+Paket di Telegram|Plans on Telegram|Pelan di Telegram|Planes en Telegram|Planos no Telegram|Offres Telegram|Tarife auf Telegram|Тарифы в Telegram|Telegram planları|Telegram 套餐|Telegram のプラン|Telegram 요금제
+Kunci langganan MahiRouter|MahiRouter subscription key|Kunci langganan MahiRouter|Clave de MahiRouter|Chave do MahiRouter|Clé MahiRouter|MahiRouter-Aboschlüssel|Ключ MahiRouter|MahiRouter anahtarı|MahiRouter 订阅密钥|MahiRouter 契約キー|MahiRouter 구독 키
+API key · opsional untuk model lokal|API key · optional for local models|Kunci API · pilihan bagi model setempat|Clave API · opcional para modelos locales|Chave API · opcional para modelos locais|Clé API · facultative en local|API-Schlüssel · lokal optional|Ключ API · локально необязателен|API anahtarı · yerelde isteğe bağlı|API 密钥 · 本地模型可选|API キー · ローカルでは任意|API 키 · 로컬 모델은 선택 사항
+Disimpan di keyring OS setelah terhubung|Stored in the system keyring after connecting|Disimpan dalam keyring selepas disambung|Se guarda en el llavero al conectar|Salva no chaveiro ao conectar|Stockée dans le trousseau à la connexion|Nach Verbindung im Schlüsselbund gespeichert|После подключения хранится в связке ключей|Bağlanınca sistem anahtarlığına kaydedilir|连接后保存在系统密钥环中|接続後にキーチェーンへ保存|연결 후 시스템 키링에 저장
+Cek paket & impor model|Check plan & import models|Semak pelan dan import|Ver plan e importar|Ver plano e importar|Vérifier et importer|Tarif prüfen und laden|Проверить и загрузить|Planı denetle ve al|检查套餐并导入|プラン確認と取得|요금제 확인 및 가져오기
+Cek paket saja|Check plan only|Semak pelan sahaja|Solo ver plan|Ver só o plano|Vérifier le forfait|Nur Tarif prüfen|Проверить тариф|Yalnızca plan|仅检查套餐|プランのみ確認|요금제만 확인
+Tidak dicantumkan|Not specified|Tidak dinyatakan|Sin especificar|Não informado|Non précisé|Keine Angabe|Не указано|Belirtilmemiş|未指定|指定なし|미지정
+Batas token tidak dicantumkan|Token limit not reported|Had token tidak dinyatakan|Sin límite informado|Limite não informado|Limite non précisée|Tokenlimit unbekannt|Лимит токенов неизвестен|Token sınırı belirtilmedi|未报告令牌上限|上限は未報告|토큰 한도 미보고
+Peninjau paralel di Turbo|Parallel reviewers in Turbo|Penyemak selari Turbo|Revisores en Turbo|Revisores no Turbo|Réviseurs Turbo|Parallele Turbo-Prüfer|Проверки Turbo|Paralel Turbo incelemeleri|Turbo 并行审查者|Turbo 同時レビュー数|Turbo 동시 검토자
+Anggota lain menunggu giliran.|Other members wait their turn.|Ahli lain menunggu giliran.|Los demás esperan su turno.|Outros aguardam a vez.|Les autres attendent leur tour.|Andere warten.|Остальные ждут очереди.|Diğer üyeler sırada bekler.|其他成员依次等待。|他のメンバーは順番を待ちます。|나머지 팀원은 대기합니다.
+Lanjutkan chat jika ada peninjau gagal|Continue chatting if a reviewer fails|Teruskan jika penyemak gagal|Continuar si falla un revisor|Continuar se um revisor falhar|Continuer si une révision échoue|Bei Prüffehler fortfahren|Продолжать при сбое проверки|İnceleme başarısızsa devam et|审查失败时继续对话|レビュー失敗時も続行|검토 실패 시 계속
+Buat draf tim War Room|Draft a War Room team|Draf pasukan War Room|Crear equipo de War Room|Criar equipe do War Room|Préparer l’équipe War Room|War-Room-Team entwerfen|Черновик команды War Room|War Room ekip taslağı|创建 War Room 团队草稿|War Room チームの下書き|War Room 팀 초안
+URL folder rilis, diakhiri /|Release folder URL ending in /|URL folder keluaran berakhir /|URL de versiones terminada en /|URL de versões com / no fim|URL terminée par /|Update-URL mit / am Ende|Адрес каталога с / в конце|Sonunda / olan sürüm adresi|更新目录网址以 / 结尾|末尾が / のリリース URL|끝에 /가 있는 릴리스 URL
+MCP lokal|Local MCP|MCP setempat|MCP local|MCP local|MCP local|Lokales MCP|Локальный MCP|Yerel MCP|本地 MCP|ローカル MCP|로컬 MCP
+Argumen JSON|JSON arguments|Argumen JSON|Argumentos JSON|Argumentos JSON|Arguments JSON|JSON-Argumente|Аргументы JSON|JSON bağımsız değişkenleri|JSON 参数|JSON 引数|JSON 인수
+Jalankan sekali|Run once|Jalankan sekali|Ejecutar una vez|Executar uma vez|Lancer une fois|Einmal ausführen|Запустить раз|Bir kez çalıştır|运行一次|一度実行|한 번 실행
+Skill untuk MahiStudio Agent|MahiStudio Agent skills|Kemahiran MahiStudio Agent|Habilidades de MahiStudio Agent|Habilidades do MahiStudio Agent|Compétences de MahiStudio Agent|Skills für MahiStudio Agent|Навыки MahiStudio Agent|MahiStudio Agent becerileri|MahiStudio Agent 技能|MahiStudio Agent スキル|MahiStudio Agent 스킬
+Hanya 20 peringatan pertama ditampilkan.|Showing only the first 20 warnings.|Hanya 20 amaran pertama.|Solo los 20 primeros avisos.|Apenas os 20 primeiros avisos.|20 premiers avis uniquement.|Nur die ersten 20 Warnungen.|Только первые 20 предупреждений.|İlk 20 uyarı gösterilir.|仅显示前 20 条警告。|最初の警告 20 件のみ表示。|처음 20개 경고만 표시합니다.
+Impor teks yang sudah dibaca|Import reviewed text|Import teks disemak|Importar texto revisado|Importar texto revisado|Importer le texte vérifié|Geprüften Text laden|Импорт проверенного текста|İncelenen metni al|导入已审阅文本|確認済みテキストを取得|검토한 텍스트 가져오기
+Batas sesi belum tersedia|Session limit unavailable|Had sesi tidak tersedia|Límite de sesión no disponible|Limite da sessão indisponível|Limite de session inconnue|Sitzungslimit unbekannt|Лимит сеанса неизвестен|Oturum sınırı bilinmiyor|会话上限未知|セッション上限不明|세션 한도 미확인
+Ganti penyedia|Switch provider|Tukar penyedia|Cambiar proveedor|Trocar provedor|Changer de fournisseur|Anbieter wechseln|Сменить провайдера|Sağlayıcı değiştir|更换提供商|提供元を変更|제공업체 변경
+Lepas pin|Unpin|Nyahsemat|Desfijar|Desafixar|Détacher|Lösen|Открепить|Sabitlemeyi kaldır|取消置顶|固定解除|고정 해제
+Portal API|API portal|Portal API|Portal API|Portal API|Portail API|API-Portal|Портал API|API portalı|API 门户|API ポータル|API 포털
+Ganti API key|Replace API key|Tukar kunci API|Cambiar clave API|Trocar chave API|Changer la clé API|API-Schlüssel ändern|Сменить ключ API|API anahtarını değiştir|更换 API 密钥|API キーを変更|API 키 변경
+Kosongkan untuk memakai kunci yang tersimpan|Leave blank to use the saved key|Kosongkan untuk guna kunci disimpan|Deja en blanco para usar la clave guardada|Deixe vazio para usar a chave salva|Laissez vide pour utiliser la clé enregistrée|Leer lassen für gespeicherten Schlüssel|Оставьте пустым для сохранённого ключа|Kayıtlı anahtar için boş bırakın|留空以使用已保存的密钥|空欄で保存済みキーを使用|저장된 키를 사용하려면 비워 두세요
+Tempel API key di sini|Paste your API key here|Tampal kunci API di sini|Pega tu clave API aquí|Cole a chave API aqui|Collez la clé API ici|API-Schlüssel hier einfügen|Вставьте ключ API|API anahtarını yapıştırın|在此粘贴 API 密钥|API キーを貼り付け|API 키 붙여넣기
+Koneksi eksternal aktif di ruang ini.|External connections enabled in this workspace.|Sambungan luar aktif di sini.|Conexiones externas activas.|Conexões externas ativas.|Connexions externes actives.|Externe Verbindungen aktiv.|Внешние соединения разрешены.|Harici bağlantılar açık.|已启用外部连接。|外部接続が有効です。|외부 연결이 활성화되었습니다.
+Simpan tanpa uji|Save without testing|Simpan tanpa ujian|Guardar sin probar|Salvar sem testar|Enregistrer sans test|Ohne Test speichern|Сохранить без проверки|Test etmeden kaydet|不测试直接保存|テストせずに保存|검사 없이 저장
+Izinkan & simpan tanpa uji|Allow & save without testing|Benarkan dan simpan tanpa ujian|Permitir y guardar sin probar|Permitir e salvar sem testar|Autoriser et enregistrer sans test|Erlauben und ohne Test speichern|Разрешить и сохранить без проверки|İzin ver ve test etmeden kaydet|允许并直接保存|許可してテストせず保存|허용 및 검사 없이 저장
+Izinkan & impor model|Allow & import models|Benarkan dan import model|Permitir e importar|Permitir e importar|Autoriser et importer|Erlauben und laden|Разрешить и загрузить|İzin ver ve al|允许并导入模型|許可してモデルを取得|허용 및 모델 가져오기
+Sinkronkan model|Sync models|Segerakkan model|Sincronizar modelos|Sincronizar modelos|Synchroniser les modèles|Modelle abgleichen|Обновить модели|Modelleri eşitle|同步模型|モデルを同期|모델 동기화
+Isi ID model manual|Enter model ID manually|Masukkan ID model|Indica el ID del modelo|Insira o ID do modelo|Saisir l’ID du modèle|Modell-ID eingeben|Введите ID модели|Model kimliği girin|手动输入模型 ID|モデル ID を入力|모델 ID 직접 입력
+Gunakan daftar bawaan jika impor gagal|Use built-in list if import fails|Guna senarai terbina jika import gagal|Usar lista integrada si falla la importación|Usar lista interna se a importação falhar|Utiliser la liste intégrée en cas d’échec|Bei Fehler interne Liste nutzen|При ошибке использовать встроенный список|İçe aktarma hatasında yerleşik listeyi kullan|导入失败时用内置列表|取得失敗時に内蔵リストを使用|가져오기 실패 시 기본 목록 사용
+Belum ada kunci tersimpan yang cocok.|No matching saved keys.|Tiada kunci sepadan.|Sin claves coincidentes.|Nenhuma chave encontrada.|Aucune clé trouvée.|Keine passenden Schlüssel.|Нет подходящих ключей.|Eşleşen anahtar yok.|无匹配的密钥。|一致するキーなし。|일치하는 키가 없습니다.
+Menipis|Running low|Hampir habis|Poco saldo|Quase no fim|Presque épuisé|Fast leer|На исходе|Az kaldı|即将用尽|残りわずか|잔여량 부족
+Saldo belum disinkronkan|Balance not synced|Baki belum disegerakkan|Saldo sin sincronizar|Saldo não sincronizado|Solde non synchronisé|Guthaben nicht abgeglichen|Баланс не обновлён|Bakiye eşitlenmedi|余额未同步|残高未同期|잔액 동기화 안 됨
+Kuota server lokal tidak dilaporkan|Local server quota unavailable|Kuota tempatan tidak tersedia|Cuota local desconocida|Cota local desconhecida|Quota local indisponible|Lokales Kontingent unbekannt|Локальная квота неизвестна|Yerel kota bilinmiyor|本地配额未知|ローカル利用枠不明|로컬 할당량 미확인
+Sisa paket tidak dilaporkan penyedia|Provider did not report remaining quota|Penyedia tidak melaporkan baki|El proveedor no indica la cuota restante|Provedor não informa a cota restante|Quota restant non communiqué|Restkontingent nicht gemeldet|Провайдер не сообщил остаток|Sağlayıcı kalan kotayı bildirmedi|提供商未报告剩余配额|提供元から残量の報告なし|제공업체가 남은 한도를 알리지 않음
+Batas harian lokal akun|Daily local limit for this account|Had harian tempatan akaun|Límite diario local de la cuenta|Limite diário local da conta|Limite locale quotidienne du compte|Lokales Tageslimit des Kontos|Локальный лимит аккаунта в день|Yerel günlük hesap sınırı|账户本地每日上限|アカウントのローカル日次上限|계정 로컬 일일 한도
+Catat sisa kuota|Record remaining quota|Catat baki kuota|Registrar cuota restante|Registrar cota restante|Noter le quota restant|Restkontingent erfassen|Записать остаток|Kalan kotayı kaydet|记录剩余配额|残量を記録|남은 할당량 기록
+Kelompok model|Model group|Kumpulan model|Grupo de modelos|Grupo de modelos|Groupe de modèles|Modellgruppe|Группа моделей|Model grubu|模型组|モデルグループ|모델 그룹
+Sisa %|Left %|Baki %|Resta %|Resta %|Reste %|Übrig %|Остаток %|Kalan %|剩余 %|残り %|잔여 %
+Reset mnt|Reset min|Tetap semula min|Reinicio min|Redefinir min|Réinit. min|Reset Min.|Сброс мин|Sıfırla dk|重置分钟|リセット分|초기화 분
+Catat|Record|Catat|Anotar|Registrar|Noter|Eintragen|Записать|Kaydet|记录|記録|기록
+Periksa sesi lewat /usage|Check session using /usage|Semak sesi dengan /usage|Ver sesión con /usage|Ver sessão com /usage|Session via /usage|Sitzung mit /usage prüfen|Проверить через /usage|Oturumu /usage ile denetle|通过 /usage 检查会话|/usage で確認|/usage로 확인
+Buka CodeBuddy · Profil → Usage|Open CodeBuddy · Profile → Usage|Buka CodeBuddy · Profil → Usage|Abrir CodeBuddy · Perfil → Usage|Abrir CodeBuddy · Perfil → Usage|CodeBuddy · Profil → Usage|CodeBuddy · Profil → Usage|CodeBuddy · Профиль → Usage|CodeBuddy · Profil → Usage|打开 CodeBuddy · 个人资料 → Usage|CodeBuddy · プロフィール → Usage|CodeBuddy · 프로필 → Usage
+Lihat Settings → Models di Antigravity|Open Settings → Models in Antigravity|Lihat Settings → Models di Antigravity|Ver Settings → Models en Antigravity|Ver Settings → Models no Antigravity|Antigravity · Settings → Models|Antigravity · Settings → Models|Antigravity · Settings → Models|Antigravity · Settings → Models|在 Antigravity 查看 Settings → Models|Antigravity の Settings → Models|Antigravity · Settings → Models
+Buka pemakaian di penyedia|View usage at provider|Lihat penggunaan di penyedia|Ver uso en el proveedor|Ver uso no provedor|Voir l’usage chez le fournisseur|Nutzung beim Anbieter|Расход у провайдера|Sağlayıcıda kullanımı gör|在提供商处查看用量|提供元で使用量を確認|제공업체에서 사용량 확인
+Kelola langganan|Manage subscription|Urus langganan|Gestionar suscripción|Gerenciar assinatura|Gérer l’abonnement|Abo verwalten|Управление подпиской|Aboneliği yönet|管理订阅|契約管理|구독 관리
+Token dilaporkan|Reported tokens|Token dilaporkan|Tokens informados|Tokens informados|Jetons signalés|Gemeldete Token|Учтённые токены|Bildirilen tokenlar|已报告令牌|報告済みトークン|보고된 토큰
+Sisa ≤ 20%|Remaining ≤ 20%|Baki ≤ 20%|Resta ≤ 20%|Resta ≤ 20%|Reste ≤ 20%|Übrig ≤ 20%|Остаток ≤ 20%|Kalan ≤ 20%|剩余 ≤ 20%|残り ≤ 20%|잔여 ≤ 20%
+Tambahkan akun atau API key untuk melihat kuota.|Add an account or API key to see quota.|Tambah akaun atau kunci API untuk kuota.|Añade una cuenta o clave API para ver la cuota.|Adicione conta ou chave API para ver a cota.|Ajoutez un compte ou une clé API pour voir les quotas.|Konto oder API-Schlüssel für Kontingente hinzufügen.|Добавьте аккаунт или ключ API для просмотра квоты.|Kota için hesap veya API anahtarı ekleyin.|添加账户或 API 密钥查看配额。|利用枠の表示にはアカウントか API キーを追加。|계정 또는 API 키를 추가하면 할당량이 표시됩니다.
+Tidak ada akun yang diketahui menipis.|No known accounts are running low.|Tiada akaun diketahui hampir habis.|No hay avisos de cuota baja.|Sem alertas de cota baixa.|Aucune alerte de quota.|Keine bekannten Engpässe.|Нет известных низких остатков.|Düşük kota uyarısı yok.|暂无低配额提醒。|残量の警告なし。|할당량 부족 경고가 없습니다.
+Akun tidak ditemukan.|Account not found.|Akaun tidak ditemui.|Cuenta no encontrada.|Conta não encontrada.|Compte introuvable.|Konto nicht gefunden.|Аккаунт не найден.|Hesap bulunamadı.|未找到账户。|アカウントなし。|계정을 찾을 수 없습니다.
+Tanpa batas|Unlimited|Tiada had|Sin límite|Sem limite|Illimité|Unbegrenzt|Без ограничений|Sınırsız|无限制|無制限|무제한
+Batas harian ruang ini|Daily workspace limit|Had harian ruang|Límite diario del espacio|Limite diário do espaço|Limite quotidienne de l’espace|Tageslimit des Bereichs|Дневной лимит области|Günlük alan sınırı|工作区每日上限|ワークスペースの日次上限|작업 공간 일일 한도
+Sinkronkan saldo tiap 5 menit saat panel terbuka|Sync balances every 5 minutes while this panel is open|Segerakkan baki setiap 5 minit semasa panel dibuka|Sincronizar cada 5 min con el panel abierto|Sincronizar a cada 5 min com o painel aberto|Synchroniser toutes les 5 min quand le panneau est ouvert|Bei offenem Fenster alle 5 Min. abgleichen|Обновлять каждые 5 минут при открытой панели|Panel açıkken 5 dakikada bir eşitle|面板打开时每 5 分钟同步余额|パネル表示中は 5 分ごとに同期|패널이 열려 있을 때 5분마다 동기화
+Pilih model utama dulu.|Choose a main model first.|Pilih model utama dahulu.|Elige el modelo principal.|Escolha o modelo principal.|Choisissez le modèle principal.|Hauptmodell wählen.|Выберите основную модель.|Ana modeli seçin.|请先选择主模型。|メインモデルを選択。|기본 모델을 선택하세요.
+Model ini sudah menjadi model utama.|This is already the main model.|Model ini sudah menjadi model utama.|Ya es el modelo principal.|Este já é o modelo principal.|C’est déjà le modèle principal.|Bereits Hauptmodell.|Это уже основная модель.|Zaten ana model.|已是主模型。|すでにメインモデルです。|이미 기본 모델입니다.
+Model sudah terputus.|Model is disconnected.|Model terputus.|Modelo desconectado.|Modelo desconectado.|Modèle déconnecté.|Modell getrennt.|Модель отключена.|Model bağlı değil.|模型已断开。|モデルが切断されました。|모델 연결이 끊겼습니다.
+Salin aplikasi lengkap ke folder yang bisa ditulis, lalu buka kembali.|Copy the complete app to a writable folder, then reopen it.|Salin aplikasi lengkap ke folder yang boleh ditulis dan buka semula.|Copia la aplicación completa a una carpeta con permiso de escritura y vuelve a abrirla.|Copie o aplicativo completo para uma pasta gravável e abra-o novamente.|Copiez toute l’application dans un dossier accessible en écriture, puis rouvrez-la.|Kopiere die gesamte App in einen beschreibbaren Ordner und öffne sie erneut.|Скопируйте приложение целиком в папку с правом записи и откройте заново.|Uygulamanın tamamını yazılabilir bir klasöre kopyalayıp yeniden açın.|将完整应用复制到可写文件夹后重新打开。|アプリ全体を書き込み可能なフォルダにコピーし、再度開いてください。|앱 전체를 쓰기 가능한 폴더로 복사한 뒤 다시 여세요.

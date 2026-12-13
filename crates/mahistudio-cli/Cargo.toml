@@ -1,0 +1,28 @@
+[package]
+name = "mahistudio-cli"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+mahistudio-protocol.workspace = true
+mahistudio-orchestrator.workspace = true
+mahistudio-harness.workspace = true
+mahistudio-adapters.workspace = true
+mahistudio-vault.workspace = true
+mahistudio-worktrees.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+zeroize.workspace = true
+git2.workspace = true
+rpassword = "7"
+ratatui = {version="0.30", default-features=false, features=["crossterm"]}
+crossterm = "0.29"
+
+[[bin]]
+name = "mstudio"
+path = "src/main.rs"
+
+[dev-dependencies]
+tempfile.workspace = true

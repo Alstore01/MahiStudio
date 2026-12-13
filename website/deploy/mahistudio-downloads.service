@@ -1,0 +1,32 @@
+[Unit]
+Description=Count completed MahiStudio downloads
+After=nginx.service
+ConditionPathExists=/var/log/nginx/mahistudio.access.log
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I -B /usr/local/lib/mahistudio/download_counter.py /var/log/nginx/mahistudio.access.log /var/www/mahistudio/current/download /var/lib/mahistudio-downloads /run/mahistudio-downloads/public.json
+User=mahistudio-downloads
+Group=mahistudio-downloads
+SupplementaryGroups=adm
+TemporaryFileSystem=/var/log:ro
+BindReadOnlyPaths=/var/log/nginx/mahistudio.access.log -/var/log/nginx/mahistudio.access.log.1
+StateDirectory=mahistudio-downloads
+StateDirectoryMode=0700
+RuntimeDirectory=mahistudio-downloads
+RuntimeDirectoryMode=0755
+RuntimeDirectoryPreserve=yes
+UMask=0077
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateNetwork=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+CapabilityBoundingSet=
+MemoryMax=96M
+TimeoutStartSec=90
+Nice=10

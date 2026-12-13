@@ -1,0 +1,29 @@
+# Profil uji untuk ekspresi aritmetika pendek. Longgarkan prompt coder untuk tugas umum.
+# Uji llama-server lokal, nama alias qwen. Ubah URL dan model sesuai server.
+# line_edit membatasi usulan menjadi satu baris yang kamu tunjuk.
+[limits]
+rounds = 2
+tokens = 20000
+output = 300
+
+[providers.local]
+kind="openai"
+line_edit=true
+model="qwen"
+endpoint="http://127.0.0.1:8080/v1/chat/completions"
+
+[providers.review]
+kind="openai"
+line_edit=true
+model="review-model"
+endpoint="http://127.0.0.1:8080/v1/chat/completions"
+
+[agents.coder]
+role="implementer"
+provider="local"
+prompt='Keep the Rust replacement under 12 characters. Keep the reason short.'
+
+[agents.critic]
+role="reviewer"
+provider="review"
+prompt='Review the Rust delta. Only if verified and correct, acknowledge with evidence citing cargo test by its exact name and tested behavior.'

@@ -1,0 +1,72 @@
+# MahiStudio static site on the shared MahiCenter server.
+# Preserve the combined format for old readers. Range offsets let the counter
+# reconcile resumed transfers without adding another log or browser tracking.
+log_format mahi_download '$remote_addr - $remote_user [$time_local] "$request" '
+                         '$status $body_bytes_sent "$http_referer" "$http_user_agent" '
+                         '"$sent_http_content_range" "$request_completion"';
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name studio.mahicenter.cloud;
+
+    location ^~ /.well-known/acme-challenge/ {
+        root /var/www/acme;
+        default_type text/plain;
+        try_files $uri =404;
+    }
+    location / {
+        return 301 https://studio.mahicenter.cloud$request_uri;
+    }
+}
+
+server {
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+    server_name studio.mahicenter.cloud;
+    root /var/www/mahistudio/current;
+    index index.html;
+    autoindex off;
+
+    ssl_certificate /etc/letsencrypt/live/studio.mahicenter.cloud/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/studio.mahicenter.cloud/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    include /etc/nginx/snippets/mahicenter-waf.conf;
+    access_log /var/log/nginx/mahistudio.access.log;
+    error_log /var/log/nginx/mahistudio.error.log;
+
+    add_header Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" always;
+    add_header Referrer-Policy "no-referrer" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()" always;
+    add_header Strict-Transport-Security "max-age=31536000" always;
+
+    location = /_headers { return 404; }
+    location / {
+        expires -1;
+        try_files $uri $uri/ =404;
+    }
+    location = /download-stats.json {
+        alias /run/mahistudio-downloads/public.json;
+        default_type application/json;
+        expires -1;
+        etag off;
+        if_modified_since off;
+        limit_except GET { deny all; }
+    }
+    location ^~ /download/ {
+        access_log /var/log/nginx/mahistudio.access.log mahi_download;
+        types { text/plain txt sha256; }
+        default_type application/octet-stream;
+        gzip off;
+        try_files $uri =404;
+    }
+    location ^~ /updates/ {
+        types { application/json json; }
+        default_type application/octet-stream;
+        gzip off;
+        expires -1;
+        try_files $uri =404;
+    }
+}

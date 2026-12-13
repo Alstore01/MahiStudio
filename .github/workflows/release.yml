@@ -1,0 +1,62 @@
+name: Publish desktop packages
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: desktop-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Read checksums from the tagged commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          version=${GITHUB_REF_NAME#v}
+          mkdir packages
+          manifest="SHA256SUMS-$version.txt"
+          gh api -H "Accept: application/vnd.github.raw+json" \
+            "repos/$GH_REPO/contents/releases/$version/$manifest?ref=$GITHUB_SHA" > "packages/$manifest"
+
+      - name: Verify all platform packages from the official site
+        working-directory: packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=${GITHUB_REF_NAME#v}
+          manifest="SHA256SUMS-$version.txt"
+          [[ $(wc -l < "$manifest") == 18 ]]
+          [[ $(awk '{print $2}' "$manifest" | sort -u | wc -l) == 18 ]]
+          while read -r hash name; do
+            [[ "$hash" =~ ^[a-f0-9]{64}$ ]]
+            [[ "$name" =~ ^(MahiStudio|mahistudio)-[a-zA-Z0-9._-]+$ ]]
+            [[ "$name" == *-"$version"-* ]]
+            curl --fail --silent --show-error --proto '=https' --retry 3 \
+              --user-agent 'MahiStudio-Release-Monitor/1.0' --max-time 240 \
+              "https://studio.mahicenter.cloud/download/$name" -o "$name"
+          done < "$manifest"
+          sha256sum --check --strict "$manifest"
+
+      - name: Publish verified downloads and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create "$GITHUB_REF_NAME" packages/* --verify-tag \
+            --title "MahiStudio $GITHUB_REF_NAME" \
+            --notes "Windows (Setup.exe / ZIP), macOS (DMG / ZIP), Linux (AppImage / DEB / Arch / tar.gz). Pilih x86_64 untuk Intel atau AMD dan arm64 atau aarch64 untuk ARM. Paket macOS Universal mendukung Intel dan Apple Silicon. Periksa berkas dengan SHA256SUMS sebelum memasang. [Panduan instalasi](https://studio.mahicenter.cloud/#download)"

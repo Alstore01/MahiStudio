@@ -1,0 +1,22 @@
+pkgname=mahistudio
+pkgver=0.1.5
+pkgrel=1
+pkgdesc="Native Rust desktop for AI chat and collaborative code review"
+arch=('x86_64' 'aarch64')
+depends=('glibc>=2.35' 'libgcc_s.so=1-64' 'libcrypto.so=3-64' 'zlib' 'dbus'
+         'libxkbcommon' 'libx11' 'libxcb' 'libxi' 'libxcursor' 'libxrandr' 'wayland')
+optdepends=('bubblewrap: isolated project checks' 'gnome-keyring: Secret Service provider' 'ffmpeg: video backgrounds')
+options=('!debug' '!strip')
+source_x86_64=("MahiStudio-$pkgver-linux-x86_64.tar.gz")
+source_aarch64=("MahiStudio-$pkgver-linux-arm64.tar.gz")
+sha256sums_x86_64=('efe8ea6c319a2942464d162e7188b4441ec987c4d6ddb35d00697836570f5230')
+sha256sums_aarch64=('92a1281e41ffa8c216b3a4e782fd5e9064bb5978e6cb79aa9368284a36181437')
+
+package() {
+    cd "MahiStudio-$pkgver-linux-${CARCH/aarch64/arm64}"
+    install -d "$pkgdir/usr/bin" "$pkgdir/usr/share/doc/$pkgname" "$pkgdir/usr/share/licenses/$pkgname"
+    install -m755 bin/{mahistudio,mstudio,mahistudiod} "$pkgdir/usr/bin/"
+    cp -r share/{applications,icons} "$pkgdir/usr/share/"
+    install -m644 providers.md crew.toml line-edit.toml "$pkgdir/usr/share/doc/$pkgname/"
+    install -m644 LICENSE-* "$pkgdir/usr/share/licenses/$pkgname/"
+}

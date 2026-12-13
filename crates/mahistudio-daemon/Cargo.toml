@@ -1,0 +1,22 @@
+[package]
+name = "mahistudio-daemon"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "mahistudiod"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+ctrlc = { version = "3.5", features = ["termination"] }
+mahistudio-adapters.workspace = true
+mahistudio-harness.workspace = true
+mahistudio-orchestrator.workspace = true
+mahistudio-vault.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

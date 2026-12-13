@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<!-- locale-head -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b11">
+<meta name="description" content="Gabungkan model lokal dan API dalam satu tim. Susun rencana, tinjau perubahan kode, lalu putuskan sendiri apa yang masuk ke Git.">
+<title>MahiStudio — Studio kode untuk tim AI-mu</title>
+<link rel="icon" href="art/mark.png">
+<link rel="stylesheet" href="studio.css?v=@VERSION@-stats1">
+<script src="studio.js?v=@VERSION@-stats1" defer></script>
+</head>
+<body id="atas">
+<a class="skip" href="#utama">{{skip}}</a>
+<header><div class="wrap nav">
+  <a href="#atas" class="brand"><img src="art/mark.png" width="36" height="36" alt="">MahiStudio</a>
+  <nav aria-label="{{Utama}}" id="nav"><a href="#demo">{{demo}}</a><a href="#fitur">{{features}}</a><a href="#tampilan">{{screens}}</a><a href="#panduan">{{guide}}</a></nav>
+  <div class="right">
+    <!-- language-picker -->
+    <button id="motion" title="{{pause}}" aria-label="{{pause}}"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M7 5v10m6-10v10"/></svg></button>
+    <a class="get" href="#instalasi">{{download}} <img src="art/icons/studio/download.svg" alt=""></a>
+    <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="{{menu}}"><svg width="21" height="20" viewBox="0 0 21 20" stroke="currentColor" stroke-width="1.6"><path d="M2 6h17M2 14h17"/></svg></button>
+  </div>
+</div></header>
+<main id="utama">
+  <div class="sky"><div class="hero wrap">
+    <div class="intro">
+      <a class="tag" href="#rilis"><i></i>{{Pratinjau}} v@VERSION@ <span class="divider"></span> {{news}} <b>↗</b></a>
+      <h1>{{studio}}<br><em>{{models}}</em></h1>
+      <p>{{intro}}</p>
+      <div class="buttons">
+        <a class="primary" id="download" href="#instalasi" aria-describedby="package-info"><img src="art/icons/studio/download.svg" alt=""><span data-download-label>{{choose}}</span></a>
+        <a class="secondary" href="#demo"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7"><path d="M4.5 2.7v12.6L15 9Z"/></svg>{{try}}</a>
+      </div>
+      <div class="download-info">
+        <small id="package-info" aria-live="polite">Windows · macOS · Linux</small>
+        <a href="#instalasi" id="other-os"><span data-other-label>{{all}}</span> <span aria-hidden="true">↓</span></a>
+      </div>
+      <a class="download-meter" href="#download-stats" hidden>
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 12v2.5A2.5 2.5 0 0 0 5.5 17h9a2.5 2.5 0 0 0 2.5-2.5V12"/></svg>
+        {{dlTotal}} <b data-count="total"></b>
+      </a>
+    </div>
+    <div class="visual">
+      <div class="stage">
+        <div class="stars"></div><div class="halo"></div>
+        <svg class="orbits" viewBox="0 0 540 490" fill="none" aria-hidden="true">
+          <defs><linearGradient id="beam" x1="0" x2=".86" y1=".4" y2=".6"><stop stop-color="currentColor" stop-opacity=".1"/><stop offset=".38" stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity=".15"/></linearGradient></defs>
+          <g stroke="currentColor" opacity=".27"><circle cx="270" cy="248" r="194"/><circle cx="270" cy="248" r="222" stroke-dasharray="1 8" stroke-width="5"/><path d="M270 8v37m0 405v36M30 248h40m401 0h40M112 89l9 9m298 299 9 9m-314-1 12-12M415 104l12-12"/></g>
+          <g transform="rotate(-21 270 248)"><ellipse cx="270" cy="248" rx="268" ry="114" stroke="url(#beam)"/><ellipse cx="270" cy="248" rx="260" ry="105" stroke="currentColor" opacity=".15"/></g>
+          <g class="spin" stroke="currentColor"><path d="M76 248a194 194 0 0 1 42-121M464 248a194 194 0 0 1-55 135" stroke-width="2"/><circle cx="76" cy="248" r="4" fill="currentColor"/><circle cx="464" cy="248" r="4" fill="currentColor"/></g>
+        </svg>
+        <div class="tilt"><img class="mascot" src="art/mascot.png" alt="{{mascot}}" width="512" height="512" fetchpriority="high"></div>
+        <span class="moon m1"><img src="art/icons/studio/code.svg" alt=""></span><span class="moon m2"><img src="art/icons/studio/branch.svg" alt=""></span><span class="moon m3"><img src="art/icons/studio/skill.svg" alt=""></span>
+      </div>
+      <div class="palettes" role="group" aria-label="{{colors}}">
+        <img src="art/icons/studio/palette.svg" alt=""><button data-color="biru" aria-label="{{blue}}" aria-pressed="true"></button><button data-color="giok" aria-label="{{Giok}}" aria-pressed="false"></button><button data-color="ungu" aria-label="{{purple}}" aria-pressed="false"></button><button data-color="jingga" aria-label="{{orange}}" aria-pressed="false"></button>
+      </div>
+    </div>
+  </div></div>
+  <div class="strip"><div class="wrap qualities">
+    <span><img src="art/icons/studio/rust.svg" alt="">Rust + Iced</span>
+    <span><img src="art/icons/studio/local.svg" alt="">{{Riwayat lokal}}</span>
+    <span><img src="art/icons/studio/pair.svg" alt="">{{multi}}</span>
+    <span><img src="art/icons/studio/plug.svg" alt="">{{MCP lokal}}</span>
+  </div></div>
+  <section id="demo" class="wrap section">
+    <div class="kicker"><i></i> {{interactive}}</div>
+    <h2>{{bug}}</h2>
+    <p class="lead">{{simulate}}</p>
+    <div class="workbench">
+      <div class="steps">
+        <div class="file"><img src="art/icons/studio/project.svg" alt="">calc <span>/</span> src</div>
+        <button data-step="0" aria-pressed="true"><img src="art/icons/studio/plan.svg" alt="">{{Plan}} <small>01</small></button>
+        <button data-step="1" aria-pressed="false"><img src="art/icons/studio/patch.svg" alt="">{{Edit}} <small>02</small></button>
+        <button data-step="2" aria-pressed="false"><img src="art/icons/studio/reviewer.svg" alt="">{{review}} <small>03</small></button>
+        <button id="play"><img src="art/icons/studio/auto.svg" alt=""><span data-play>{{play}}</span></button>
+      </div>
+      <div class="preview">
+        <div class="file"><img src="art/icons/studio/rust.svg" alt="">lib.rs <span id="stageName">{{first}}</span></div>
+        <pre aria-label="{{diff}}"><code><span><b>1</b><u>fn</u> <em>sub</em>(a: i32, b: i32) -&gt; i32 {</span><span id="old"><b>2</b>    a + b</span><span id="fix" hidden><b>+</b>    a - b</span><span><b>3</b>}</span></code></pre>
+        <div class="run"><span>sub(</span><input id="a" type="number" min="-999" max="999" value="7" aria-label="{{a}}"> , <input id="b" type="number" min="-999" max="999" value="3" aria-label="{{b}}"> )<output id="result" aria-live="polite">{{result}} 10 · {{expected}} 4</output></div>
+        <div class="advice"><img src="art/mark.png" alt="" width="38" height="38"><div><strong>MahiStudio Agent</strong><p id="explain" aria-live="polite">{{hint1}}</p></div></div>
+      </div>
+    </div>
+    <div class="estimate">
+      <div><h3>{{estimate}}</h3><p>{{formula}}</p></div>
+      <div class="slider"><label for="members">{{reviewers}} <output id="count">4</output></label><input type="range" min="0" max="32" value="4" id="members"><small>{{range}}</small></div>
+      <div class="total"><strong id="calls">6</strong><span>{{calls}}</span></div>
+    </div>
+    <small>{{limits}}</small>
+  </section>
+  <section id="fitur" class="wrap section">
+    <div class="kicker"><i></i> {{inside}}</div><h2>{{control}}</h2>
+    <div class="featuregrid">
+      <article><img src="art/icons/studio/memory.svg" alt=""><h3>{{compact}}</h3><p>{{compactP}}</p></article>
+      <article><img src="art/icons/studio/router.svg" alt=""><h3>{{pick}}</h3><p>{{pickP}}</p><a href="#api-key">{{find}} ↓</a></article>
+      <article><img src="art/icons/studio/branch.svg" alt=""><h3>War Room</h3><p>{{git}}</p></article>
+      <article><img src="art/icons/studio/notebook.svg" alt=""><h3>{{notes}}</h3><p>{{notesP}}</p></article>
+      <article><img src="art/icons/studio/privacy.svg" alt=""><h3>{{spaces}}</h3><p>{{spacesP}}</p></article>
+      <article><img src="art/icons/studio/palette.svg" alt=""><h3>{{style}}</h3><p>{{styleP}}</p><a href="art/icons/index.html">{{icons}} ↗</a></article>
+    </div>
+    <div class="providers">
+      <span>{{login}}</span>
+      <span><img src="art/icons/providers/antigravity.svg" alt="">Antigravity</span>
+      <span><img src="art/icons/providers/codex-color.svg" alt="">Codex</span>
+      <span><img src="art/icons/providers/openrouter.svg" alt="">OpenRouter</span>
+      <span><img src="art/icons/providers/codebuddy-color.svg" alt="">CodeBuddy</span>
+      <span><img class="mono-logo" src="art/icons/providers/github-copilot-cli.svg" alt="">GitHub Copilot</span>
+      <span><img class="mono-logo" src="art/icons/providers/cursor.svg" alt="">Cursor</span>
+      <span><img src="art/icons/providers/gemini-color.svg" alt="">Gemini</span>
+      <span><img class="mono-logo" src="art/icons/providers/qoder.svg" alt="">Qoder</span>
+      <span><img class="mono-logo" src="art/icons/providers/auggie.svg" alt="">Augment</span>
+      <a href="#akun">{{how}} ↓</a>
+    </div>
+    <section class="catalog" id="api-key" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <div><h3 id="catalog-title">{{catalog}}</h3><p>{{keyHelp}}</p></div>
+        <div class="catalog-search"><img src="art/icons/studio/search.svg" width="17" height="17" alt=""><input id="find-api" type="search" autocomplete="off" placeholder="{{search}}" aria-label="{{find}}"><output id="matches" for="find-api">60</output></div>
+      </div>
+      <ul id="presets" aria-label="{{urls}}"><!-- preset-rows --></ul>
+      <p id="missing-api" hidden>{{empty}}</p>
+      <button id="more-api" aria-controls="presets" aria-expanded="false" hidden>{{more}}</button>
+    </section>
+  </section>
+  <section id="tampilan" class="wrap section">
+    <div class="kicker"><i></i> {{desktop}}</div><h2>{{tour}}</h2>
+    <div class="shots">
+      <div class="choices" aria-label="{{shots}}" role="group">
+        <button data-shot="desktop" aria-pressed="true">{{chat}}</button><button data-shot="compact" aria-pressed="false">Compact</button><button data-shot="model" aria-pressed="false">{{Model}}</button><button data-shot="agen" aria-pressed="false">{{Agen}}</button><button data-shot="skill-list" aria-pressed="false">{{Skill}}</button><button data-shot="accounts" aria-pressed="false">{{Akun AI}}</button><button data-shot="api-keys" aria-pressed="false">{{API Key}}</button><button data-shot="quota" aria-pressed="false">{{Kuota}}</button><button data-shot="bahasa" aria-pressed="false">{{Bahasa}}</button><button data-shot="warna" aria-pressed="false">{{palette}}</button>
+      </div>
+      <figure>
+      <div class="tour-bar">
+        <span id="position">01 / 10</span><strong id="view-name">{{chat}}</strong>
+        <button id="back-shot" aria-label="{{Sebelumnya}}" aria-controls="screen"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4m6-6-6 6 6 6"/></svg></button>
+        <button id="forward-shot" aria-label="{{Berikutnya}}" aria-controls="screen"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg></button>
+      </div>
+      <div id="tour-track" aria-hidden="true"><i></i></div>
+      <button id="zoom" aria-label="{{zoom}}"><img id="screen" src="art/desktop.png" width="1120" height="730" loading="lazy" alt="{{shotDesktop}}"><svg class="zoomicon" width="19" height="19" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="8.2" cy="8.2" r="5.9"/><path d="M12.6 12.6 18 18M5.7 8.2h5m-2.5-2.5v5"/></svg></button>
+      <button id="retry" hidden>{{retryShot}}</button>
+      <figcaption aria-live="polite" id="caption">{{shotDesktop}}</figcaption></figure>
+    </div>
+    <dialog aria-label="{{shots}}"><div><button id="prev" aria-label="{{Sebelumnya}}">←</button><strong id="shotname">{{chat}}</strong><button id="next" aria-label="{{Berikutnya}}">→</button><button id="close" aria-label="{{Tutup}}">×</button></div><img id="full" alt="{{shots}}"></dialog>
+  </section>
+  <section class="wrap section" id="instalasi" aria-labelledby="download-title">
+    <div class="kicker"><i></i> {{Pratinjau}} v@VERSION@</div>
+    <div class="download-title">
+      <h2 id="download-title">{{getApp}}</h2>
+      <div id="platforms" role="group" aria-label="{{target}}" hidden>
+        <button data-os="windows" aria-controls="packages-windows" aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></svg>Windows
+        </button>
+        <button data-os="macos" aria-controls="packages-macos" aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M15.9 1c.2 2.5-1.9 5-4.5 5.1C11.2 3.7 13.4 1.3 15.9 1Zm3.8 7.5c-3.4 2.1-3.4 6.7.7 8.4-1.2 3-3.1 6-5.1 5.7-1.3-.2-1.7-.8-3.3-.8-1.4 0-2.4.9-3.5.9-2.7 0-6-6.1-6-10.2 0-3.8 2.6-6.2 5.5-6.2 1.6 0 2.8 1 4 1 1 0 2.6-1 4-1 1.5 0 3 .8 3.7 2.2Z"/></svg>macOS
+        </button>
+        <button data-os="linux" aria-controls="packages-linux" aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17C2 14 7 11 7 8V6a5 5 0 0 1 10 0v2c0 3 5 6 2 9M8 20q4 2 8 0M7 16l2 4c1 3-6 1-7 0l1-3 2-1q1-1 2 0Zm10 0-2 4c-1 3 6 1 7 0l-1-3-2-1q-1-1-2 0ZM9 9l3-1.5L15 9l-3 2zM10 5.5v.3m4-.3v.3M9 12l-1 2m7-2 1 2"/></svg>Linux
+        </button>
+      </div>
+    </div>
+    <aside id="download-stats" aria-label="{{dlTotal}}" hidden>
+      <dl>
+        <div><dt>{{dlTotal}}</dt><dd data-count="total"></dd></div>
+        <div><dt>Windows</dt><dd data-count="windows"></dd></div>
+        <div><dt>macOS</dt><dd data-count="macos"></dd></div>
+        <div><dt>Linux</dt><dd data-count="linux"></dd></div>
+      </dl>
+      <p>{{dlNote}}</p>
+    </aside>
+    <div class="device-info">
+      <p id="device-note" aria-live="polite">{{device}}</p>
+      <a href="#prosesor">{{check}} <span aria-hidden="true">↓</span></a>
+    </div>
+    <div id="packages"><!-- download-rows --></div>
+    <div class="download-foot">
+      <p data-for="windows">{{windows}}</p>
+      <p data-for="macos">{{macos}}</p>
+      <p data-for="linux">{{linux}}</p>
+      <a class="checksum" href="download/SHA256SUMS-@VERSION@.txt" download>{{hash}} SHA-256 ↓</a>
+    </div>
+  </section>
+  <section class="wrap section installation" id="panduan">
+    <div>
+      <div class="kicker"><i></i> {{guide}}</div><h2>{{start}}</h2>
+      <p class="lead">{{install}}</p>
+    </div>
+    <div class="guide">
+      <details open><summary>{{launch}}</summary>
+        <p><strong>Windows</strong> — {{winHelp}}</p>
+        <p><strong>macOS</strong> — {{macHelp}}</p>
+        <p><strong>Linux</strong> — {{linuxHelp}}</p>
+      </details>
+      <details id="prosesor"><summary>{{check}}</summary>
+        <p>{{cpuHelp}}</p>
+        <p>{{terminal}} &nbsp; x86_64 → x86-64 · aarch64 → ARM64</p>
+        <div class="copy"><code id="commands">uname -m</code><button data-copy="commands">{{Salin}}</button></div>
+      </details>
+      <details><summary>{{API Key}} · {{Lokal / kustom}}</summary>
+        <p>{{apiHelp}}</p><p>{{localHelp}}</p>
+      </details>
+      <details id="akun"><summary>{{Akun AI}} · {{Kuota}}</summary>
+        <p>{{signIn}}</p><p>{{usage}}</p>
+      </details>
+      <details><summary>{{Pembaruan}}</summary><p>{{feedHelp}}</p>
+        <div class="copy"><code id="feed">https://studio.mahicenter.cloud/updates/</code><button data-copy="feed" hidden>{{Salin}}</button></div>
+      </details>
+      <details id="rilis"><summary>{{news}} · v@VERSION@</summary>
+        <p>Windows · macOS · Linux &nbsp; / &nbsp; x86-64 · ARM64</p><p>{{feedHelp}}</p>
+      </details>
+    </div>
+  </section>
+</main>
+<section id="kontak" class="wrap contacts" aria-label="{{contactLinks}}">
+  <div>
+    <h3>{{devContact}}</h3>
+    <a id="developer" href="https://wa.me/6285166958700" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5.1 16.3A9.25 9.25 0 1 1 8 19.1L3 20.7Z"/><path fill="currentColor" stroke="none" d="M9 6.75c-.6-.3-1.9.47-1.9 2.12 0 2.92 4.4 7.42 7.64 7.42 1.27 0 2.35-1.19 2.24-2.17-.06-.54-2.35-1.62-2.88-1.63-.56-.02-.9 1.28-1.43 1.07a8.12 8.12 0 0 1-3.24-3.03c-.2-.54 1.07-.94 1.05-1.52C10.45 8.5 9.5 7 9 6.75Z"/></svg>
+      <span>WhatsApp <bdi>+62 851-6695-8700</bdi></span>
+    </a>
+  </div>
+  <div>
+    <h3>{{ourChannels}}</h3>
+    <div class="channels">
+      <a id="telegram" href="https://t.me/mahicenter" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2.2 11.4 21 3.6l-3.4 16.8-8.3-6.8 6.9-6L7 12.9Z"/></svg>
+        Telegram
+      </a>
+      <a id="wa-channel" href="https://whatsapp.com/channel/0029Vb7vOOyLY6cyTRQF1M06" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 16.3A9.25 9.25 0 1 1 8 19.1L3 20.7Z"/><path d="M7 10v3h3l5 2.5v-8L10 10Zm3 3 .6 2.5M17.6 10.5v2"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+<footer class="wrap"><a href="#atas" class="brand"><img src="art/mark.png" alt="" width="30" height="30">MahiStudio</a><small>Desktop · v@VERSION@</small><a href="#atas">{{top}} ↑</a></footer>
+</body></html>
