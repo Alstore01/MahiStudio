@@ -5,6 +5,8 @@ const base = new URL(process.argv[2] || 'http://127.0.0.1:8080/');
 const live = base.href==='https://studio.mahicenter.cloud/';
 assert(live || ['127.0.0.1','localhost','[::1]'].includes(base.hostname));
 const contacts = {
+  'nav-github': 'https://github.com/Alstore01/MahiStudio',
+  github: 'https://github.com/Alstore01/MahiStudio',
   developer: 'https://wa.me/6285166958700',
   telegram: 'https://t.me/mahicenter',
   'wa-channel': 'https://whatsapp.com/channel/0029Vb7vOOyLY6cyTRQF1M06'
@@ -23,6 +25,9 @@ const contacts = {
     stats=await (await response).json();
     await page.waitForSelector('#download-stats:not([hidden])');
     assert.equal(await page.locator('.package-count').count(),18);
+    const manifest = await page.locator('.checksum').getAttribute('href');
+    const version = manifest.match(/SHA256SUMS-(\d+\.\d+\.\d+)\.txt$/)[1];
+    contacts['github-release']=contacts.github+'/releases/tag/v'+version;
     for(const [id,url] of Object.entries(contacts)){
       const a=page.locator('#'+id);
       assert.equal(await a.getAttribute('href'),url);
@@ -38,9 +43,15 @@ const contacts = {
       const formatted=new Intl.NumberFormat(code).format(stats.total);
       assert.deepEqual(await page.locator('[data-count=total]').allTextContents(),[formatted,formatted]);
       assert.equal(await page.locator('.package-count').count(),18);
-      for(const width of [320,390,800,1280]){
+      for(const width of [320,390,800,961,1024,1280]){
         await page.setViewportSize({width,height:850});
-        const bad=await page.evaluate(()=>[document.body,...document.querySelectorAll('#kontak,#kontak a,#download-stats,#download-stats dd,.download-meter,.files,.package-count')].filter(e=>e.clientWidth && e.scrollWidth>e.clientWidth+1).map(e=>e.id||e.className||e.tagName));
+        if (width===390) {
+          await page.click('#menu');
+          assert(await page.locator('#nav-github').isVisible());
+          await page.keyboard.press('Escape');
+        }
+        if(width>960) assert(await page.locator('#nav-github').isVisible());
+        const bad=await page.evaluate(()=>[document.body,...document.querySelectorAll('.nav,#nav,.release-links,#kontak,#kontak a,#download-stats,#download-stats dd,.download-meter,.files,.package-count')].filter(e=>e.clientWidth && e.scrollWidth>e.clientWidth+1).map(e=>e.id||e.className||e.tagName));
         assert.deepEqual(bad,[],code+' '+width+' '+bad.join(','));
       }
     }

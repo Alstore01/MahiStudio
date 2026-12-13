@@ -104,7 +104,7 @@ Pengujian memeriksa 24 profil browser simulasi, 12 bahasa pada 13 lebar layar, p
 
 ## Statistik unduhan dan kontak
 
-Bagian [kontak](https://studio.mahicenter.cloud/#kontak) di `template.html` memuat WhatsApp pengembang dan kanal resmi Telegram serta WhatsApp. Label dalam 12 bahasa ada di `locales/web.txt`.
+Navigasi dan bagian [kontak](https://studio.mahicenter.cloud/#kontak) di `template.html` menautkan [repositori GitHub](https://github.com/Alstore01/MahiStudio). Di samping checksum, tautan GitHub Releases mengikuti versi paket yang ditampilkan. Bagian kontak juga memuat WhatsApp pengembang dan kanal resmi Telegram serta WhatsApp. Label dalam 12 bahasa ada di `locales/web.txt`.
 
 Server menghitung transfer paket yang lengkap melalui `/download/`. Setiap unduhan ulang yang selesai ikut dihitung. Total ini menggambarkan transfer di situs, sehingga jumlah orang, instalasi dan unduhan di GitHub dapat berbeda. Permintaan HEAD, pemeriksaan otomatis yang dikenali, agen tanpa identitas, serta berkas lain diabaikan. Penyaringan bot bersifat perkiraan. Riwayat awal dibatasi berkas log yang tersedia dan ukuran paket yang dikenali. Log yang lama tidak cukup untuk menggabungkan potongan unduhan.
 
